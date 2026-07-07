@@ -1,0 +1,70 @@
+{
+  "id": "gpt-oss-120b",
+  "round": 2,
+  "channel": "ollama",
+  "model": "gpt-oss:120b-cloud",
+  "family": "GPT-OSS",
+  "persona": "western_science_ed_researcher",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"dimensions\": [\n    {\n      \"id\": \"D1\",\n      \"importance\": 4,\n      \"clarity\": 3,\n      \"distinctiveness\": 3,\n      \"comment\": \"The two poles simplify internal diversity within each tradition.\"\n    },\n    {\n      \"id\": \"D2\",\n      \"importance\": 3,\n      \"clarity\": 3,\n      \"distinctiveness\": 3,\n      \"comment\": \"\"\n    },\n    {\n      \"id\": \"D3\",\n      \"importance\": 3,\n      \"clarity\": 2,\n      \"distinctiveness\": 2,\n      \"comment\": \"The definition of ‘pedagogical logic’ is dense and may blur with knowledge‑structure sequencing.\"\n    },\n    {\n      \"id\": \"D4\",\n      \"importance\": 4,\n      \"clarity\": 3,\n      \"distinctiveness\": 2,\n      \"comment\": \"Overlap with D2/D3 as teacher design is tied to content organization and sequencing.\"\n    },\n    {\n      \"id\": \"D5\",\n      \"importance\": 3,\n      \"clarity\": 3,\n      \"distinctiveness\": 4,\n      \"comment\": \"\"\n    },\n    {\n      \"id\": \"D6\",\n      \"importance\": 3,\n      \"clarity\": 4,\n      \"distinctiveness\": 4,\n      \"comment\": \"\"\n    },\n    {\n      \"id\": \"D7\",\n      \"importance\": 4,\n      \"clarity\": 4,\n      \"distinctiveness\": 4,\n      \"comment\": \"\"\n    }\n  ],\n  \"overall_comment\": \"The framework captures most major axes, but D3’s wording and its overlap with D2, plus D4’s redundancy with other dimensions, reduce overall distinctiveness.\"\n}\n```",
+  "parsed": {
+    "dimensions": [
+      {
+        "id": "D1",
+        "importance": 4,
+        "clarity": 3,
+        "distinctiveness": 3,
+        "comment": "The two poles simplify internal diversity within each tradition."
+      },
+      {
+        "id": "D2",
+        "importance": 3,
+        "clarity": 3,
+        "distinctiveness": 3,
+        "comment": ""
+      },
+      {
+        "id": "D3",
+        "importance": 3,
+        "clarity": 2,
+        "distinctiveness": 2,
+        "comment": "The definition of ‘pedagogical logic’ is dense and may blur with knowledge‑structure sequencing."
+      },
+      {
+        "id": "D4",
+        "importance": 4,
+        "clarity": 3,
+        "distinctiveness": 2,
+        "comment": "Overlap with D2/D3 as teacher design is tied to content organization and sequencing."
+      },
+      {
+        "id": "D5",
+        "importance": 3,
+        "clarity": 3,
+        "distinctiveness": 4,
+        "comment": ""
+      },
+      {
+        "id": "D6",
+        "importance": 3,
+        "clarity": 4,
+        "distinctiveness": 4,
+        "comment": ""
+      },
+      {
+        "id": "D7",
+        "importance": 4,
+        "clarity": 4,
+        "distinctiveness": 4,
+        "comment": ""
+      }
+    ],
+    "overall_comment": "The framework captures most major axes, but D3’s wording and its overlap with D2, plus D4’s redundancy with other dimensions, reduce overall distinctiveness."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T14:04:52"
+}

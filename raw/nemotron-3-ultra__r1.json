@@ -1,0 +1,95 @@
+{
+  "id": "nemotron-3-ultra",
+  "round": 1,
+  "channel": "ollama",
+  "model": "nemotron-3-ultra:cloud",
+  "family": "Nemotron",
+  "persona": "soviet_didactics_scholar",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"D7 — Developmental Theory and Age Periodization\",\n      \"definition\": \"The psychological theory of child development that determines *when* specific content is introduced and *how* the curriculum is staged across age levels.\",\n      \"rationale\": \"The Soviet tradition is uniquely defined by its reliance on cultural-historical periodization (Elkonin, Davydov) to sequence content, whereas Western standards (NGSS, CCSS) use loose learning progressions without a unified developmental theory; this is a major structural axis of difference.\"\n    },\n    {\n      \"name\": \"D8 — Curriculum Governance and Textbook Regime\",\n      \"definition\": \"The mechanism by which the intended curriculum is materialised into mandatory or recommended artefacts (textbooks, teacher guides) and enforced.\",\n      \"rationale\": \"The Soviet tradition operates through a single-state textbook and strict methodological letters (metodicheskie pisma), while the Western tradition relies on decentralised adoption, commercial competition, and alignment rubrics; this explains implementation fidelity gaps better than pedagogical logic alone.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D1\", \"D2\"],\n      \"into\": \"D1-2 — Epistemic Architecture of the Curriculum\",\n      \"rationale\": \"Epistemological basis (D1) and knowledge structure (D2) are inseparable in both traditions: dialectical-materialist realism *entails* nauchnost'/logical derivation, just as pragmatist constructivism *entails* big-ideas/convergence; separating them creates a false analytic distinction.\"\n    }\n  ],\n  \"splits\": [\n    {\n      \"id\": \"D3\",\n      \"into\": [\n        \"D3a — Direction of Abstraction (Abstract-to-Concrete vs Concrete-to-Abstract)\",\n        \"D3b — Role of Theoretical Generalisation vs Empirical Generalisation\"\n      ],\n      \"rationale\": \"D3 conflates the *direction of movement* (abstract↔concrete) with the *type of generalisation* (theoretical/essential vs empirical/superficial) that Davydov and Vygotsky treat as distinct; the latter is the deeper differentiator of learning activity design.\"\n    },\n    {\n      \"id\": \"D4\",\n      \"into\": [\n        \"D4a — Teacher's Epistemic Authority (Source of Legitimacy)\",\n        \"D4b — Teacher's Design Agency (Curriculum Making vs Curriculum Enactment)\"\n      ],\n      \"rationale\": \"The Soviet teacher's authority stems from mastery of the *theoretical structure of the discipline* (epistemic), while the Western teacher's legitimacy rests on PCK and responsiveness to students (pedagogic); simultaneously, the Soviet teacher historically had *zero* design agency (state script), whereas the Western teacher is expected to adapt—two independent axes.\"\n    }\n  ],\n  \"rewrites\": [\n    {\n      \"id\": \"D1\",\n      \"suggested_definition\": \"The ontological commitment of the curriculum: whether scientific knowledge is treated as an objective, law-governed structure of reality (dialectical-materialist realism) or as a socially negotiated, revisable human construction (pragmatist constructivism).\",\n      \"rationale\": \"The original definition blurs ontology and pedagogy ('how knowledge relates to the learner'); the rewrite isolates the epistemic commitment that drives the other dimensions.\"\n    },\n    {\n      \"id\": \"D2\",\n      \"suggested_definition\": \"The organising logic of content selection and sequencing: logical-systematic derivation from foundational theoretical concepts (nauchnost') versus thematic clustering around big ideas, practices, and crosscutting concepts.\",\n      \"rationale\": \"Removes the redundant 'coherence' framing and makes nauchnost' the explicit contrast to the Western three-dimensional architecture.\"\n    },\n    {\n      \"id\": \"D5\",\n      \"suggested_definition\": \"The construct of 'understanding' that assessment validates: demonstrated mastery of the internal logical-hierarchical relations of a theoretical system versus demonstrated transfer of practices and ideas to novel, authentic contexts.\",\n      \"rationale\": \"The original Soviet pole ('not reducible to rote') is defensive; the rewrite names the positive construct—control of the theoretical system—without referencing the Western caricature.\"\n    },\n    {\n      \"id\": \"D6\",\n      \"suggested_definition\": \"The societal telos inscribed in the curriculum: formation of a scientific-technological subject for collective productive forces versus cultivation of an autonomous critical citizen for democratic participation.\",\n      \"rationale\": \"Replaces the vague 'workforce formation' and 'individual agency' with the specific historical categories (collective productive forces / autonomous critical citizen) that each tradition actually theorised.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Internal pluralism of the 'Western' pole\",\n      \"why\": \"The framework treats 'Anglo-American' as monolithic, erasing the sharp divide between the disciplinary-structures tradition (Bruner, Schwab, NRC 1996) and the constructivist/inquiry tradition (NRC 2012, NGSS) that the Soviet tradition actually dialogues with.\"\n    },\n    {\n      \"construct\": \"Internal pluralism of the 'Soviet/post-Soviet' pole\",\n      \"why\": \"The framework conflates the classical Davydov/Elkonin system (theoretical generalisation, abstract-to-concrete) with the Zankov system (holistic development, empirical-to-theoretical) and the modern Russian Federal State Standards (competency-based, PISA-aligned), which are mutually contradictory.\"\n    },\n    {\n      \"construct\": \"Ideological load of 'nauchnost''\",\n      \"why\": \"Nauchnost' is presented as a neutral structural principle, but historically it functioned as an ideological gatekeeper (Marxist-Leninist philosophy of nature); post-Soviet reforms struggle precisely because the construct carries this load.\"\n    }\n  ],\n  \"overall_comment\": \"The draft framework captures the canonical contrasts but reifies them as static binaries; the most productive revisions will treat each tradition as a contested field and make the developmental theory (D7) and governance regime (D8) explicit dimensions, because they explain *why* the pedagogical logic and teacher role play out so differently in practice.\"\n}\n```",
+  "parsed": {
+    "additions": [
+      {
+        "name": "D7 — Developmental Theory and Age Periodization",
+        "definition": "The psychological theory of child development that determines *when* specific content is introduced and *how* the curriculum is staged across age levels.",
+        "rationale": "The Soviet tradition is uniquely defined by its reliance on cultural-historical periodization (Elkonin, Davydov) to sequence content, whereas Western standards (NGSS, CCSS) use loose learning progressions without a unified developmental theory; this is a major structural axis of difference."
+      },
+      {
+        "name": "D8 — Curriculum Governance and Textbook Regime",
+        "definition": "The mechanism by which the intended curriculum is materialised into mandatory or recommended artefacts (textbooks, teacher guides) and enforced.",
+        "rationale": "The Soviet tradition operates through a single-state textbook and strict methodological letters (metodicheskie pisma), while the Western tradition relies on decentralised adoption, commercial competition, and alignment rubrics; this explains implementation fidelity gaps better than pedagogical logic alone."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D1",
+          "D2"
+        ],
+        "into": "D1-2 — Epistemic Architecture of the Curriculum",
+        "rationale": "Epistemological basis (D1) and knowledge structure (D2) are inseparable in both traditions: dialectical-materialist realism *entails* nauchnost'/logical derivation, just as pragmatist constructivism *entails* big-ideas/convergence; separating them creates a false analytic distinction."
+      }
+    ],
+    "splits": [
+      {
+        "id": "D3",
+        "into": [
+          "D3a — Direction of Abstraction (Abstract-to-Concrete vs Concrete-to-Abstract)",
+          "D3b — Role of Theoretical Generalisation vs Empirical Generalisation"
+        ],
+        "rationale": "D3 conflates the *direction of movement* (abstract↔concrete) with the *type of generalisation* (theoretical/essential vs empirical/superficial) that Davydov and Vygotsky treat as distinct; the latter is the deeper differentiator of learning activity design."
+      },
+      {
+        "id": "D4",
+        "into": [
+          "D4a — Teacher's Epistemic Authority (Source of Legitimacy)",
+          "D4b — Teacher's Design Agency (Curriculum Making vs Curriculum Enactment)"
+        ],
+        "rationale": "The Soviet teacher's authority stems from mastery of the *theoretical structure of the discipline* (epistemic), while the Western teacher's legitimacy rests on PCK and responsiveness to students (pedagogic); simultaneously, the Soviet teacher historically had *zero* design agency (state script), whereas the Western teacher is expected to adapt—two independent axes."
+      }
+    ],
+    "rewrites": [
+      {
+        "id": "D1",
+        "suggested_definition": "The ontological commitment of the curriculum: whether scientific knowledge is treated as an objective, law-governed structure of reality (dialectical-materialist realism) or as a socially negotiated, revisable human construction (pragmatist constructivism).",
+        "rationale": "The original definition blurs ontology and pedagogy ('how knowledge relates to the learner'); the rewrite isolates the epistemic commitment that drives the other dimensions."
+      },
+      {
+        "id": "D2",
+        "suggested_definition": "The organising logic of content selection and sequencing: logical-systematic derivation from foundational theoretical concepts (nauchnost') versus thematic clustering around big ideas, practices, and crosscutting concepts.",
+        "rationale": "Removes the redundant 'coherence' framing and makes nauchnost' the explicit contrast to the Western three-dimensional architecture."
+      },
+      {
+        "id": "D5",
+        "suggested_definition": "The construct of 'understanding' that assessment validates: demonstrated mastery of the internal logical-hierarchical relations of a theoretical system versus demonstrated transfer of practices and ideas to novel, authentic contexts.",
+        "rationale": "The original Soviet pole ('not reducible to rote') is defensive; the rewrite names the positive construct—control of the theoretical system—without referencing the Western caricature."
+      },
+      {
+        "id": "D6",
+        "suggested_definition": "The societal telos inscribed in the curriculum: formation of a scientific-technological subject for collective productive forces versus cultivation of an autonomous critical citizen for democratic participation.",
+        "rationale": "Replaces the vague 'workforce formation' and 'individual agency' with the specific historical categories (collective productive forces / autonomous critical citizen) that each tradition actually theorised."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Internal pluralism of the 'Western' pole",
+        "why": "The framework treats 'Anglo-American' as monolithic, erasing the sharp divide between the disciplinary-structures tradition (Bruner, Schwab, NRC 1996) and the constructivist/inquiry tradition (NRC 2012, NGSS) that the Soviet tradition actually dialogues with."
+      },
+      {
+        "construct": "Internal pluralism of the 'Soviet/post-Soviet' pole",
+        "why": "The framework conflates the classical Davydov/Elkonin system (theoretical generalisation, abstract-to-concrete) with the Zankov system (holistic development, empirical-to-theoretical) and the modern Russian Federal State Standards (competency-based, PISA-aligned), which are mutually contradictory."
+      },
+      {
+        "construct": "Ideological load of 'nauchnost''",
+        "why": "Nauchnost' is presented as a neutral structural principle, but historically it functioned as an ideological gatekeeper (Marxist-Leninist philosophy of nature); post-Soviet reforms struggle precisely because the construct carries this load."
+      }
+    ],
+    "overall_comment": "The draft framework captures the canonical contrasts but reifies them as static binaries; the most productive revisions will treat each tradition as a contested field and make the developmental theory (D7) and governance regime (D8) explicit dimensions, because they explain *why* the pedagogical logic and teacher role play out so differently in practice."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T13:56:13"
+}

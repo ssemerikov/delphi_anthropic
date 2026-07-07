@@ -1,0 +1,70 @@
+{
+  "id": "nemotron-3-super",
+  "round": 2,
+  "channel": "ollama",
+  "model": "nemotron-3-super:cloud",
+  "family": "Nemotron",
+  "persona": "mathematics_education_specialist",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"dimensions\": [\n    {\"id\": \"D1\", \"importance\": 4, \"clarity\": 3, \"distinctiveness\": 2, \"comment\": \"Epistemological basis overlaps substantially with knowledge structure and pedagogical logic, as ontological assumptions shape content organisation and sequencing.\"},\n    {\"id\": \"D2\", \"importance\": 4, \"clarity\": 3, \"distinctiveness\": 2, \"comment\": \"Knowledge structure is conceptually distinct but closely tied to epistemological basis; overlap exists in how views of knowledge drive organisational principles.\"},\n    {\"id\": \"D3\", \"importance\": 4, \"clarity\": 3, \"distinctiveness\": 2, \"comment\": \"Pedagogical logic overlaps with epistemological basis and knowledge structure, as theories of concept formation depend on ontological and structural assumptions.\"},\n    {\"id\": \"D4\", \"importance\": 3, \"clarity\": 3, \"distinctiveness\": 3, \"comment\": \"Teacher's role is reasonably distinct but risks conflating PCK with metodyka, which may understate differences in professional knowledge conceptions.\"},\n    {\"id\": \"D5\", \"importance\": 3, \"clarity\": 3, \"distinctiveness\": 3, \"comment\": \"Assessment philosophy is clear and distinct, though the Western pole underplays persistence of rote testing in practice.\"},\n    {\"id\": \"D6\", \"importance\": 3, \"clarity\": 3, \"distinctiveness\": 3, \"comment\": \"Social purpose is meaningful but somewhat broad; could benefit from tighter coupling to curriculum outcomes.\"},\n    {\"id\": \"D7\", \"importance\": 3, \"clarity\": 4, \"distinctiveness\": 4, \"comment\": \"Curriculum governance and codification is clear, essential for comparing traditions, and non-redundant with other dimensions.\"}\n  ],\n  \"overall_comment\": \"The framework captures key contrasts but D1-D3 suffer from conceptual overlap; refining them to isolate unique analytical contributions would strengthen distinctiveness.\"\n}\n```",
+  "parsed": {
+    "dimensions": [
+      {
+        "id": "D1",
+        "importance": 4,
+        "clarity": 3,
+        "distinctiveness": 2,
+        "comment": "Epistemological basis overlaps substantially with knowledge structure and pedagogical logic, as ontological assumptions shape content organisation and sequencing."
+      },
+      {
+        "id": "D2",
+        "importance": 4,
+        "clarity": 3,
+        "distinctiveness": 2,
+        "comment": "Knowledge structure is conceptually distinct but closely tied to epistemological basis; overlap exists in how views of knowledge drive organisational principles."
+      },
+      {
+        "id": "D3",
+        "importance": 4,
+        "clarity": 3,
+        "distinctiveness": 2,
+        "comment": "Pedagogical logic overlaps with epistemological basis and knowledge structure, as theories of concept formation depend on ontological and structural assumptions."
+      },
+      {
+        "id": "D4",
+        "importance": 3,
+        "clarity": 3,
+        "distinctiveness": 3,
+        "comment": "Teacher's role is reasonably distinct but risks conflating PCK with metodyka, which may understate differences in professional knowledge conceptions."
+      },
+      {
+        "id": "D5",
+        "importance": 3,
+        "clarity": 3,
+        "distinctiveness": 3,
+        "comment": "Assessment philosophy is clear and distinct, though the Western pole underplays persistence of rote testing in practice."
+      },
+      {
+        "id": "D6",
+        "importance": 3,
+        "clarity": 3,
+        "distinctiveness": 3,
+        "comment": "Social purpose is meaningful but somewhat broad; could benefit from tighter coupling to curriculum outcomes."
+      },
+      {
+        "id": "D7",
+        "importance": 3,
+        "clarity": 4,
+        "distinctiveness": 4,
+        "comment": "Curriculum governance and codification is clear, essential for comparing traditions, and non-redundant with other dimensions."
+      }
+    ],
+    "overall_comment": "The framework captures key contrasts but D1-D3 suffer from conceptual overlap; refining them to isolate unique analytical contributions would strengthen distinctiveness."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T14:04:47"
+}

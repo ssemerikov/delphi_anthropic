@@ -1,0 +1,78 @@
+{
+  "id": "claude-opus-4.8",
+  "round": 1,
+  "channel": "anthropic_agent",
+  "model": "opus",
+  "family": "Claude",
+  "persona": "comparative_education_scholar",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"Curriculum governance / locus of control\",\n      \"definition\": \"The locus and mechanism of curricular authority — a centralized unified state curriculum with a single sanctioned textbook (yediny uchebnik) versus decentralized, marketized, or locally/professionally negotiated provision.\",\n      \"rationale\": \"The unified-state versus pluralist-decentralized mode of curricular control is a first-order structural difference between the traditions that none of D1–D6 captures.\"\n    },\n    {\n      \"name\": \"Egalitarian premise and differentiation\",\n      \"definition\": \"Whether the same high-level theoretical curriculum is prescribed for all learners or content is differentiated and tracked by presumed readiness or ability.\",\n      \"rationale\": \"The Soviet ambition to bring every child to theoretical knowledge versus Anglo-American developmental-readiness gatekeeping and ability tracking is a distinct axis wrongly absorbed into 'social purpose'.\"\n    },\n    {\n      \"name\": \"Relation of school science to production and labour (polytechnism)\",\n      \"definition\": \"The assumed link between school science/mathematics and material production or labour — polytechnic integration versus an academic or scientific-literacy framing.\",\n      \"rationale\": \"Marxist polytechnism (politekhnizatsiya) is a defining feature of the Soviet tradition and its post-Soviet erosion that the framework omits entirely.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D2\", \"D3\"],\n      \"into\": \"Content architecture and developmental sequencing\",\n      \"rationale\": \"In both traditions the content-structuring principle and the direction of abstraction are governed by a single theory (Davydovian theoretical generalization versus convergence-by-big-ideas), so they co-vary and fail to discriminate independently.\"\n    }\n  ],\n  \"splits\": [\n    {\n      \"id\": \"D6\",\n      \"into\": [\"Individual vs collective orientation\", \"Civic-formative vs economic-instrumental end\"],\n      \"rationale\": \"D6 conflates the individual–collective axis with the citizenship–workforce axis, yet neoliberal human-capital STEM (individual + economic) shows these two vary independently.\"\n    }\n  ],\n  \"rewrites\": [\n    {\n      \"id\": \"D1\",\n      \"suggested_definition\": \"The assumed status of scientific knowledge — constructed within communities of inquiry versus an objective structure asymptotically approximated — presented as a spectrum that does not equate the Anglo-American tradition with constructivism.\",\n      \"rationale\": \"The current Western pole caricatures the Anglo-American field by ignoring its strong epistemological-realist strands (social realism / powerful knowledge à la Young and Maton, cognitivism, direct instruction).\"\n    },\n    {\n      \"id\": \"D3\",\n      \"suggested_definition\": \"The privileged direction of abstraction in instruction, distinguishing mainstream transmission of ready-made systematic knowledge from the experimental abstract-to-concrete (Davydov/El'konin) developmental strand within the Soviet tradition.\",\n      \"rationale\": \"Assigning Davydov's ascent-to-the-concrete to the entire Soviet pole misrepresents a minority research programme as mainstream Soviet schooling, which was largely transmissive.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Internal heterogeneity of the 'Western (Anglo-American)' pole\",\n      \"why\": \"The pole collapses Deweyan pragmatism, US cognitive-science curriculum (NRC 2012), and the British sociology-of-knowledge / social-realist tradition (Bernstein, Young, Maton) into one constructivist caricature that the realist strands directly contradict.\"\n    },\n    {\n      \"construct\": \"Internal heterogeneity and periodization of the 'Soviet/post-Soviet' pole\",\n      \"why\": \"It flattens the Vygotsky–Leontiev–Galperin–Zankov–Davydov differences and the sharp post-Soviet national divergence (Russia versus Kazakhstan's NUS versus Baltic EU-integration) into a single timeless position.\"\n    }\n  ],\n  \"overall_comment\": \"The framework is analytically rich but over-fitted to a single constructivist-versus-realist binary that D1–D3 restate three times, and its poles caricature both traditions as monolithic. I would keep D1 because epistemology and instructional sequence genuinely dissociate (an epistemological realist can still favour concrete-to-abstract inquiry), merge the near-redundant D2 and D3, de-caricature the poles, and add the governance and egalitarian/differentiation axes before any rating.\"\n}\n```\n",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Curriculum governance / locus of control",
+        "definition": "The locus and mechanism of curricular authority — a centralized unified state curriculum with a single sanctioned textbook (yediny uchebnik) versus decentralized, marketized, or locally/professionally negotiated provision.",
+        "rationale": "The unified-state versus pluralist-decentralized mode of curricular control is a first-order structural difference between the traditions that none of D1–D6 captures."
+      },
+      {
+        "name": "Egalitarian premise and differentiation",
+        "definition": "Whether the same high-level theoretical curriculum is prescribed for all learners or content is differentiated and tracked by presumed readiness or ability.",
+        "rationale": "The Soviet ambition to bring every child to theoretical knowledge versus Anglo-American developmental-readiness gatekeeping and ability tracking is a distinct axis wrongly absorbed into 'social purpose'."
+      },
+      {
+        "name": "Relation of school science to production and labour (polytechnism)",
+        "definition": "The assumed link between school science/mathematics and material production or labour — polytechnic integration versus an academic or scientific-literacy framing.",
+        "rationale": "Marxist polytechnism (politekhnizatsiya) is a defining feature of the Soviet tradition and its post-Soviet erosion that the framework omits entirely."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D2",
+          "D3"
+        ],
+        "into": "Content architecture and developmental sequencing",
+        "rationale": "In both traditions the content-structuring principle and the direction of abstraction are governed by a single theory (Davydovian theoretical generalization versus convergence-by-big-ideas), so they co-vary and fail to discriminate independently."
+      }
+    ],
+    "splits": [
+      {
+        "id": "D6",
+        "into": [
+          "Individual vs collective orientation",
+          "Civic-formative vs economic-instrumental end"
+        ],
+        "rationale": "D6 conflates the individual–collective axis with the citizenship–workforce axis, yet neoliberal human-capital STEM (individual + economic) shows these two vary independently."
+      }
+    ],
+    "rewrites": [
+      {
+        "id": "D1",
+        "suggested_definition": "The assumed status of scientific knowledge — constructed within communities of inquiry versus an objective structure asymptotically approximated — presented as a spectrum that does not equate the Anglo-American tradition with constructivism.",
+        "rationale": "The current Western pole caricatures the Anglo-American field by ignoring its strong epistemological-realist strands (social realism / powerful knowledge à la Young and Maton, cognitivism, direct instruction)."
+      },
+      {
+        "id": "D3",
+        "suggested_definition": "The privileged direction of abstraction in instruction, distinguishing mainstream transmission of ready-made systematic knowledge from the experimental abstract-to-concrete (Davydov/El'konin) developmental strand within the Soviet tradition.",
+        "rationale": "Assigning Davydov's ascent-to-the-concrete to the entire Soviet pole misrepresents a minority research programme as mainstream Soviet schooling, which was largely transmissive."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Internal heterogeneity of the 'Western (Anglo-American)' pole",
+        "why": "The pole collapses Deweyan pragmatism, US cognitive-science curriculum (NRC 2012), and the British sociology-of-knowledge / social-realist tradition (Bernstein, Young, Maton) into one constructivist caricature that the realist strands directly contradict."
+      },
+      {
+        "construct": "Internal heterogeneity and periodization of the 'Soviet/post-Soviet' pole",
+        "why": "It flattens the Vygotsky–Leontiev–Galperin–Zankov–Davydov differences and the sharp post-Soviet national divergence (Russia versus Kazakhstan's NUS versus Baltic EU-integration) into a single timeless position."
+      }
+    ],
+    "overall_comment": "The framework is analytically rich but over-fitted to a single constructivist-versus-realist binary that D1–D3 restate three times, and its poles caricature both traditions as monolithic. I would keep D1 because epistemology and instructional sequence genuinely dissociate (an epistemological realist can still favour concrete-to-abstract inquiry), merge the near-redundant D2 and D3, de-caricature the poles, and add the governance and egalitarian/differentiation axes before any rating."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T14:01:35"
+}

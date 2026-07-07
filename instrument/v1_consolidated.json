@@ -1,0 +1,81 @@
+{
+  "framework": "Analytical framework for comparing Western and Soviet/post-Soviet STEM curriculum traditions (consolidated after Round 1)",
+  "version": "v1",
+  "provenance": {
+    "round1_panelists": 11,
+    "summary": "Round 1 (n=11 LLM panelists) confirmed the reviewers' redundancy concern about the D1-D3 cluster: 10 of 11 panelists proposed some merge within {D1,D2,D3}, but with no majority for a single target (D1+D2: 4; D2+D3: 3; D1+D2+D3: 2). The convergent rewrites showed the overlap was substantially a drafting artefact - all three Soviet poles restated 'theory-first' - so D1, D2 and D3 were SHARPENED to carve distinct joints (ontology of knowledge; content-organisation principle; theory of concept formation) rather than merged, and the residual overlap is re-tested by the Round 2/3 distinctiveness ratings. A curriculum-governance/codification axis was proposed independently by 7-8 of 11 panelists and is ADDED as D7 (it also supplies the Bernsteinian classification/framing register). Nearly all panelists warned that the poles caricature each tradition (Davydov treated as mainstream Soviet; 'Western' treated as uniformly constructivist); poles were reworded to name the dominant strand and flag internal diversity, and this finding drives the internal-diversity revisions to the manuscript's Sections 3-4.",
+    "changes_applied": [
+      "SHARPEN D1: isolate the ontological status of knowledge from pedagogy; note realist and constructivist strands coexist within each tradition.",
+      "SHARPEN D2: define as the content-organisation principle (big ideas vs nauchnost'/osnovy nauk); remove the 'each concept derived from the preceding one' clause that smuggled sequencing (D3) into D2.",
+      "SHARPEN D3: recast as the theory of concept formation / direction of abstraction (empirical vs theoretical generalisation); distinguish the Davydov-Elkonin experimental strand from mainstream metodyka.",
+      "REWRITE D4: acknowledge partial PCK/metodyka convergence rather than a facilitator-vs-designer caricature.",
+      "REWRITE D5: note the gap between transfer-oriented reform rhetoric and high-stakes standardized-testing practice.",
+      "REWRITE D6: note that human-capital/workforce and citizenship aims are present in both traditions in different mixes.",
+      "ADD D7 Curriculum governance and codification (locus and material form of curricular authority; Bernsteinian framing)."
+    ],
+    "candidates_considered_but_not_separated": [
+      "Theory of the learner / development / ability (obuchenie-leads-development, age periodization, egalitarian-unified vs differentiated) - proposed by ~4/11; folded into the D3 concept-formation rewrite and noted under D6/D7 rather than made a separate axis, because its content overlaps D1/D3 and did not cohere into one axis.",
+      "Ideological-political grounding (Marxist-Leninist vs liberal-democratic) - ~3/11; treated as context in the manuscript rather than a rated dimension.",
+      "Language / symbolic mediation - ~2/11; below salience threshold.",
+      "Structural differentiation / selectivity / olympiad ecosystem - ~2/11; partially covered by D6/D7."
+    ]
+  },
+  "dimensions": [
+    {
+      "id": "D1",
+      "name": "Epistemological basis",
+      "definition": "The assumed ontological status of scientific knowledge - whether it is treated as a human construction warranted within communities of inquiry, or as an objective structure that theories asymptotically approximate - bracketing how content is organised (D2) or sequenced (D3).",
+      "question": "Is scientific knowledge treated as constructed and renegotiable, or as an objective structure to be systematically approximated?",
+      "western_pole": "Predominantly constructivist about the learner's route to knowledge, though realist strands coexist (social realism / 'powerful knowledge', direct instruction, conceptual-change didactics).",
+      "soviet_pole": "Predominantly dialectical-materialist realist: an objective structure to be systematically approximated; constructivist reform strands appear after 1991."
+    },
+    {
+      "id": "D2",
+      "name": "Knowledge structure",
+      "definition": "The principle governing selection and organisation of disciplinary content, independent of the order in which it is taught.",
+      "question": "Is content organised by convergence around big ideas and practices, or by correspondence to the parent discipline's logical structure (nauchnost')?",
+      "western_pole": "Big ideas, disciplinary core ideas, crosscutting concepts and practices (e.g., the NRC 2012 architecture); coherence through convergence.",
+      "soviet_pole": "Scientific systematicity (nauchnost'): the school subject mirrors the logical structure and key generalisations of its parent science (osnovy nauk)."
+    },
+    {
+      "id": "D3",
+      "name": "Pedagogical logic",
+      "definition": "The theory of concept formation underlying instructional sequencing: whether generalisations are built empirically 'upward' from cases (concrete-to-abstract) or developed by enriching an initial general theoretical relation with particulars (theoretical generalisation, abstract-to-concrete).",
+      "question": "Do generalisations form empirically from cases, or by unfolding a theoretical relation into particulars?",
+      "western_pole": "Predominantly empirical/inductive, concrete-to-abstract, inquiry-first (the NGSS default; direct-instruction and cognitive-load strands diverge).",
+      "soviet_pole": "The Davydov-Elkonin experimental strand privileges theoretical generalisation (abstract-to-concrete); mainstream Soviet metodyka followed more accessible, empirical-to-theoretical sequencing."
+    },
+    {
+      "id": "D4",
+      "name": "The teacher's role",
+      "definition": "The specialised professional knowledge attributed to the teacher in relation to disciplinary content.",
+      "question": "Is the teacher's expertise conceived as pedagogical transformation of content for sense-making (PCK) or as design of theoretically structured learning activity (metodyka)?",
+      "western_pole": "Facilitator/mediator equipped with pedagogical content knowledge (PCK); orchestrates student-driven inquiry. (PCK is itself a content-centred construct, partially converging with metodyka.)",
+      "soviet_pole": "Expert designer of learning activity (uchebnaya deyatel'nost') with command of the theoretical structure of content; the metodyka tradition is the functional cousin of PCK."
+    },
+    {
+      "id": "D5",
+      "name": "Assessment philosophy",
+      "definition": "What is taken as valid evidence that disciplinary understanding has been achieved, and through what regime it is elicited.",
+      "question": "Is understanding evidenced by transfer to novel contexts, or by mastery of systematic conceptual relationships?",
+      "western_pole": "Reform rhetoric privileges performance-based transfer to novel situations, though high-stakes standardized testing remains the dominant practice.",
+      "soviet_pole": "Mastery of systematic conceptual relations shown through logical sequence and precise definition (not rote); shifting toward competency-based assessment under reform."
+    },
+    {
+      "id": "D6",
+      "name": "Social purpose",
+      "definition": "The societal end that STEM education is understood to serve, shaping what counts as a valued outcome.",
+      "question": "Is the primary end individual agency and democratic citizenship, or collective scientific-technological capacity?",
+      "western_pole": "Individual agency and scientific literacy for democratic citizenship, alongside a strong human-capital/workforce-competitiveness strand.",
+      "soviet_pole": "Scientific-technological workforce formation for collective goals; shifting toward democratic citizenship and individual development under post-Soviet reform."
+    },
+    {
+      "id": "D7",
+      "name": "Curriculum governance and codification",
+      "definition": "The locus and material form of curricular authority - who fixes the curriculum, and in what artefacts - corresponding to Bernstein's framing (control over selection, sequencing, pacing and evaluation).",
+      "question": "Is the curriculum fixed centrally in a single sanctioned textbook, or set as decentralised standards interpreted through market texts and teacher discretion?",
+      "western_pole": "Decentralised/standards-based; market textbooks; substantial teacher and district discretion (weaker framing).",
+      "soviet_pole": "Centralised state programme plus a unified textbook (uchebnik) and prescriptive methodological guidance (stronger framing); partial decentralisation after 1991."
+    }
+  ]
+}

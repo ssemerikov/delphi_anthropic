@@ -1,0 +1,107 @@
+[
+  {
+    "channel": "ollama",
+    "model": "gemma4:31b-cloud",
+    "ok": true,
+    "secs": 3.3,
+    "sample": "OK READY"
+  },
+  {
+    "channel": "ollama",
+    "model": "minimax-m3:cloud",
+    "ok": true,
+    "secs": 1.0,
+    "sample": "OK READY"
+  },
+  {
+    "channel": "ollama",
+    "model": "nemotron-3-ultra:cloud",
+    "ok": true,
+    "secs": 6.2,
+    "sample": "OK READY"
+  },
+  {
+    "channel": "ollama",
+    "model": "qwen3-coder-next:cloud",
+    "ok": true,
+    "secs": 2.8,
+    "sample": "OK READY"
+  },
+  {
+    "channel": "ollama",
+    "model": "deepseek-v4-flash:cloud",
+    "ok": false,
+    "secs": 0.2,
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "channel": "ollama",
+    "model": "deepseek-v4-pro:cloud",
+    "ok": false,
+    "secs": 2.6,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "channel": "ollama",
+    "model": "glm-4.7:cloud",
+    "ok": false,
+    "secs": 0.2,
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "channel": "ollama",
+    "model": "glm-5.1:cloud",
+    "ok": false,
+    "secs": 0.2,
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "channel": "ollama",
+    "model": "glm-5.2:cloud",
+    "ok": false,
+    "secs": 0.2,
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "channel": "ollama",
+    "model": "gpt-oss:120b-cloud",
+    "ok": false,
+    "secs": 1.6,
+    "sample": ""
+  },
+  {
+    "channel": "ollama",
+    "model": "kimi-k2.6:cloud",
+    "ok": false,
+    "secs": 0.2,
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "channel": "ollama",
+    "model": "kimi-k2.7-code:cloud",
+    "ok": false,
+    "secs": 0.2,
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "channel": "ollama",
+    "model": "minimax-m2.7:cloud",
+    "ok": false,
+    "secs": 1.9,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "channel": "ollama",
+    "model": "nemotron-3-super:cloud",
+    "ok": false,
+    "secs": 0.3,
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "channel": "ollama",
+    "model": "qwen3.5:397b-cloud",
+    "ok": false,
+    "secs": 2.1,
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

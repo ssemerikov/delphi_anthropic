@@ -1,0 +1,15 @@
+round,item_type,item_id,item_name,n,icvi,aiken_v,mod_kappa,pct_agree,median_imp,iqr_imp,median_clar,aiken_v_dist,median_dist,iqr_dist
+2,dimensions,D1,Epistemological basis,11,1.0,0.939,1.0,1.0,4.0,0.0,3.0,0.576,3.0,1.0
+2,dimensions,D2,Knowledge structure,11,1.0,0.97,1.0,1.0,4.0,0.0,4.0,0.667,3.0,0.0
+2,dimensions,D3,Pedagogical logic,11,1.0,0.939,1.0,1.0,4.0,0.0,3.0,0.545,3.0,1.0
+2,dimensions,D4,The teacher's role,11,1.0,0.788,1.0,1.0,3.0,1.0,3.0,0.667,3.0,2.0
+2,dimensions,D5,Assessment philosophy,11,1.0,0.667,1.0,1.0,3.0,0.0,3.0,0.818,3.0,1.0
+2,dimensions,D6,Social purpose,11,1.0,0.788,1.0,1.0,3.0,1.0,3.0,0.909,4.0,1.0
+2,dimensions,D7,Curriculum governance and codification,11,1.0,0.879,1.0,1.0,4.0,1.0,4.0,0.97,4.0,0.0
+3,dimensions,D1,Epistemological basis,11,1.0,1.0,1.0,1.0,4.0,0.0,3.0,0.364,2.0,0.0
+3,dimensions,D2,Knowledge structure,11,1.0,1.0,1.0,1.0,4.0,0.0,4.0,0.788,3.0,1.0
+3,dimensions,D3,Pedagogical logic,11,1.0,0.879,1.0,1.0,4.0,1.0,3.0,0.364,2.0,0.0
+3,dimensions,D4,The teacher's role,11,1.0,0.697,1.0,1.0,3.0,0.0,3.0,0.515,3.0,1.0
+3,dimensions,D5,Assessment philosophy,11,1.0,0.667,1.0,1.0,3.0,0.0,3.0,0.848,4.0,1.0
+3,dimensions,D6,Social purpose,11,1.0,0.758,1.0,1.0,3.0,1.0,4.0,0.97,4.0,0.0
+3,dimensions,D7,Curriculum governance and codification,11,1.0,1.0,1.0,1.0,4.0,0.0,4.0,1.0,4.0,0.0

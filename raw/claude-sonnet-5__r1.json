@@ -1,0 +1,78 @@
+{
+  "id": "claude-sonnet-5",
+  "round": 1,
+  "channel": "anthropic_agent",
+  "model": "sonnet",
+  "family": "Claude",
+  "persona": "curriculum_theorist",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"Pedagogic framing / locus of control\",\n      \"definition\": \"The degree and locus of control (state, school, teacher, or student) over the pacing, sequencing rules, and evaluative criteria of instruction, independent of the content's logical or philosophical structure.\",\n      \"rationale\": \"The framework borrows Bernsteinian vocabulary but never actually operationalizes 'framing' (control over pacing/criteria) as distinct from 'direction of abstraction' (D3) or 'professional knowledge' (D4); a nauchnost'-sequenced syllabus can be enacted with strong or weak framing just as an inquiry curriculum can, so this is a genuinely independent axis.\"\n    },\n    {\n      \"name\": \"Structural differentiation and selectivity\",\n      \"definition\": \"The degree to which the system sorts students into differentiated STEM pathways (elite specialised schools, olympiad pipelines, streaming/tracking) versus delivering a common curriculum with in-class differentiation.\",\n      \"rationale\": \"Soviet physmat schools/olympiad pipelines and Western AP/IB/gifted tracking are very different stratification architectures governing access to disciplinary knowledge, a core equity concern in the Bernstein-Young tradition that D6's abstract 'social purpose' does not capture structurally.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D2\", \"D3\"],\n      \"into\": \"Curricular architecture (organisation and sequencing)\",\n      \"rationale\": \"As written, D2's 'logical-derivation/nauchnost'' and D3's 'abstract-to-concrete ascent' (likewise D2's 'big ideas/convergence' and D3's 'concrete-to-abstract induction') describe one design principle from the content-organisation side and the sequencing side respectively, so scoring them separately double-counts a single source of variation rather than capturing two independent ones.\"\n    }\n  ],\n  \"splits\": [\n    {\n      \"id\": \"D5\",\n      \"into\": [\"Construct of understanding assessed (transfer vs. systematic conceptual mastery)\", \"Assessment stakes and function (low-stakes formative/diagnostic vs. high-stakes gatekeeping/selection)\"],\n      \"rationale\": \"The current dimension conflates what counts as evidence of understanding with how much consequential weight the assessment carries; the post-Soviet unified state exam (EGE/ZNO) shares a 'systematic mastery' construct with classical Soviet oral exams but has a radically different, Western-like gatekeeping function, so stakes/function vary independently of construct.\"\n    }\n  ],\n  \"rewrites\": [\n    {\n      \"id\": \"D1\",\n      \"suggested_definition\": \"Reframe away from 'construction vs. objective structure' (which wrongly implies Western science educators are ontological anti-realists) toward: whether the discipline's conceptual system is treated as an already-achieved, logically complete body to be inducted into, or as continually renegotiable by learner communities.\",\n      \"rationale\": \"Most Western constructivist science-education researchers (including NGSS's framers) are realists about the objects of science while being constructivist only about the learner's route to knowing them, so the current wording caricatures the Western pole as denying objective reality rather than contesting how it is warranted.\"\n    },\n    {\n      \"id\": \"D4\",\n      \"suggested_definition\": \"Specify that 'uchebnaya deyatel'nost'' is Davydov-Elkonin terminology for one influential but minority reformist school, and separately characterise the mainstream/classical Soviet teacher's role (Skatkin, Lerner, Kraevskii) as an authoritative transmitter of systematised scientific content via the explanatory-illustrative method.\",\n      \"rationale\": \"Presenting Davydov's activity-theoretic 'learning activity design' as if it were representative of Soviet pedagogy generally overstates the reach of an experimental minority tradition and erases the more transmission-oriented mainstream that most Soviet-educated students actually experienced.\"\n    },\n    {\n      \"id\": \"D6\",\n      \"suggested_definition\": \"Add human-capital/workforce-competitiveness framing (e.g., 'STEM crisis' discourse, America COMPETES Act, PCAST reports) to the Western pole alongside individual agency/citizenship, rather than presenting citizenship as its singular telos.\",\n      \"rationale\": \"Actual US STEM policy discourse is at least as economistic and competitiveness-driven as the Soviet pole it is being contrasted with, so isolating citizenship/agency as 'the' Western purpose caricatures the policy landscape.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Intra-'Western' heterogeneity: US NGSS-style reform vs. UK/English knowledge-rich curriculum\",\n      \"why\": \"Post-2010 English curriculum reform was built explicitly on Michael Young's own critique of constructivist/skills curricula and pushes toward disciplinary, logically sequenced 'powerful knowledge' that sits closer to the framework's Soviet pole than its US-derived 'Western' pole on D1-D3, undermining the binary that the whole framework rests on.\"\n    },\n    {\n      \"construct\": \"Intra-'Soviet' heterogeneity: Davydov-Elkonin developmental system vs. mainstream classical Soviet didactics\",\n      \"why\": \"Davydov's theory was implemented in a minority of experimental schools, while the mainstream classroom delivered nauchnost'-organised content through comparatively traditional explanatory-illustrative methods, so using Davydov as the exemplar across D2-D4 overstates the coherence and reach of a single reformist school as 'the' Soviet tradition.\"\n    }\n  ],\n  \"overall_comment\": \"The set is close to sufficient but has one real redundancy (D2/D3, which I recommend merging) and one real gap (no dimension actually operationalizes Bernsteinian framing/control, which I recommend adding); D1 should stay distinct from D2/D3 despite reviewer concern, since ontology of knowledge is logically separable from curricular organisation even though the two traditions happen to package them together. The more serious problem is not inter-dimension redundancy but intra-pole flattening: both 'Western' and 'Soviet/post-Soviet' are treated as monolithic when each contains internally opposed strands (US NGSS vs. UK knowledge-rich; Davydov-Elkonin vs. classical Soviet didactics), and the framework should either narrow its scope claims or explicitly name which strand each pole represents before any comparative rating proceeds.\"\n}\n```\n",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Pedagogic framing / locus of control",
+        "definition": "The degree and locus of control (state, school, teacher, or student) over the pacing, sequencing rules, and evaluative criteria of instruction, independent of the content's logical or philosophical structure.",
+        "rationale": "The framework borrows Bernsteinian vocabulary but never actually operationalizes 'framing' (control over pacing/criteria) as distinct from 'direction of abstraction' (D3) or 'professional knowledge' (D4); a nauchnost'-sequenced syllabus can be enacted with strong or weak framing just as an inquiry curriculum can, so this is a genuinely independent axis."
+      },
+      {
+        "name": "Structural differentiation and selectivity",
+        "definition": "The degree to which the system sorts students into differentiated STEM pathways (elite specialised schools, olympiad pipelines, streaming/tracking) versus delivering a common curriculum with in-class differentiation.",
+        "rationale": "Soviet physmat schools/olympiad pipelines and Western AP/IB/gifted tracking are very different stratification architectures governing access to disciplinary knowledge, a core equity concern in the Bernstein-Young tradition that D6's abstract 'social purpose' does not capture structurally."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D2",
+          "D3"
+        ],
+        "into": "Curricular architecture (organisation and sequencing)",
+        "rationale": "As written, D2's 'logical-derivation/nauchnost'' and D3's 'abstract-to-concrete ascent' (likewise D2's 'big ideas/convergence' and D3's 'concrete-to-abstract induction') describe one design principle from the content-organisation side and the sequencing side respectively, so scoring them separately double-counts a single source of variation rather than capturing two independent ones."
+      }
+    ],
+    "splits": [
+      {
+        "id": "D5",
+        "into": [
+          "Construct of understanding assessed (transfer vs. systematic conceptual mastery)",
+          "Assessment stakes and function (low-stakes formative/diagnostic vs. high-stakes gatekeeping/selection)"
+        ],
+        "rationale": "The current dimension conflates what counts as evidence of understanding with how much consequential weight the assessment carries; the post-Soviet unified state exam (EGE/ZNO) shares a 'systematic mastery' construct with classical Soviet oral exams but has a radically different, Western-like gatekeeping function, so stakes/function vary independently of construct."
+      }
+    ],
+    "rewrites": [
+      {
+        "id": "D1",
+        "suggested_definition": "Reframe away from 'construction vs. objective structure' (which wrongly implies Western science educators are ontological anti-realists) toward: whether the discipline's conceptual system is treated as an already-achieved, logically complete body to be inducted into, or as continually renegotiable by learner communities.",
+        "rationale": "Most Western constructivist science-education researchers (including NGSS's framers) are realists about the objects of science while being constructivist only about the learner's route to knowing them, so the current wording caricatures the Western pole as denying objective reality rather than contesting how it is warranted."
+      },
+      {
+        "id": "D4",
+        "suggested_definition": "Specify that 'uchebnaya deyatel'nost'' is Davydov-Elkonin terminology for one influential but minority reformist school, and separately characterise the mainstream/classical Soviet teacher's role (Skatkin, Lerner, Kraevskii) as an authoritative transmitter of systematised scientific content via the explanatory-illustrative method.",
+        "rationale": "Presenting Davydov's activity-theoretic 'learning activity design' as if it were representative of Soviet pedagogy generally overstates the reach of an experimental minority tradition and erases the more transmission-oriented mainstream that most Soviet-educated students actually experienced."
+      },
+      {
+        "id": "D6",
+        "suggested_definition": "Add human-capital/workforce-competitiveness framing (e.g., 'STEM crisis' discourse, America COMPETES Act, PCAST reports) to the Western pole alongside individual agency/citizenship, rather than presenting citizenship as its singular telos.",
+        "rationale": "Actual US STEM policy discourse is at least as economistic and competitiveness-driven as the Soviet pole it is being contrasted with, so isolating citizenship/agency as 'the' Western purpose caricatures the policy landscape."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Intra-'Western' heterogeneity: US NGSS-style reform vs. UK/English knowledge-rich curriculum",
+        "why": "Post-2010 English curriculum reform was built explicitly on Michael Young's own critique of constructivist/skills curricula and pushes toward disciplinary, logically sequenced 'powerful knowledge' that sits closer to the framework's Soviet pole than its US-derived 'Western' pole on D1-D3, undermining the binary that the whole framework rests on."
+      },
+      {
+        "construct": "Intra-'Soviet' heterogeneity: Davydov-Elkonin developmental system vs. mainstream classical Soviet didactics",
+        "why": "Davydov's theory was implemented in a minority of experimental schools, while the mainstream classroom delivered nauchnost'-organised content through comparatively traditional explanatory-illustrative methods, so using Davydov as the exemplar across D2-D4 overstates the coherence and reach of a single reformist school as 'the' Soviet tradition."
+      }
+    ],
+    "overall_comment": "The set is close to sufficient but has one real redundancy (D2/D3, which I recommend merging) and one real gap (no dimension actually operationalizes Bernsteinian framing/control, which I recommend adding); D1 should stay distinct from D2/D3 despite reviewer concern, since ontology of knowledge is logically separable from curricular organisation even though the two traditions happen to package them together. The more serious problem is not inter-dimension redundancy but intra-pole flattening: both 'Western' and 'Soviet/post-Soviet' are treated as monolithic when each contains internally opposed strands (US NGSS vs. UK knowledge-rich; Davydov-Elkonin vs. classical Soviet didactics), and the framework should either narrow its scope claims or explicitly name which strand each pole represents before any comparative rating proceeds."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T14:01:35"
+}

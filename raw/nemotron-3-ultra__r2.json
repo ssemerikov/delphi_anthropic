@@ -1,0 +1,70 @@
+{
+  "id": "nemotron-3-ultra",
+  "round": 2,
+  "channel": "ollama",
+  "model": "nemotron-3-ultra:cloud",
+  "family": "Nemotron",
+  "persona": "soviet_didactics_scholar",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"dimensions\": [\n    {\n      \"id\": \"D1\",\n      \"importance\": 4,\n      \"clarity\": 3,\n      \"distinctiveness\": 3,\n      \"comment\": \"The Western pole conflates constructivist learning theory with epistemological constructivism; 'social realism' is an epistemological stance, not a pedagogical one.\"\n    },\n    {\n      \"id\": \"D2\",\n      \"importance\": 4,\n      \"clarity\": 4,\n      \"distinctiveness\": 3,\n      \"comment\": \"Clear distinction between 'convergence' (topical coherence) and 'nauchnost'' (logical systematicity), though D2 and D3 are tightly coupled in the Soviet tradition.\"\n    },\n    {\n      \"id\": \"D3\",\n      \"importance\": 4,\n      \"clarity\": 4,\n      \"distinctiveness\": 2,\n      \"comment\": \"Substantial overlap with D2: 'nauchnost'' (D2) dictates the logical structure that 'theoretical generalization' (D3) unfolds; they are two sides of the same didactic coin in Davydov.\"\n    },\n    {\n      \"id\": \"D4\",\n      \"importance\": 4,\n      \"clarity\": 4,\n      \"distinctiveness\": 4,\n      \"comment\": \"The PCK vs. metodyka contrast is sharp, theoretically grounded, and non-redundant with content or logic dimensions.\"\n    },\n    {\n      \"id\": \"D5\",\n      \"importance\": 3,\n      \"clarity\": 3,\n      \"distinctiveness\": 3,\n      \"comment\": \"The 'transfer vs. mastery' contrast is useful but the Western pole obscures the gap between reform rhetoric (transfer) and dominant practice (standardized testing).\"\n    },\n    {\n      \"id\": \"D6\",\n      \"importance\": 3,\n      \"clarity\": 3,\n      \"distinctiveness\": 3,\n      \"comment\": \"The 'human capital' strand in the West and 'workforce formation' in the USSR are functionally similar; the dimension overstates the ideological contrast.\"\n    },\n    {\n      \"id\": \"D7\",\n      \"importance\": 4,\n      \"clarity\": 4,\n      \"distinctiveness\": 4,\n      \"comment\": \"Governance (framing strength) is a necessary structural condition that explains the fidelity of D2-D4 implementation; distinct from the pedagogical dimensions.\"\n    }\n  ],\n  \"overall_comment\": \"The framework is strong but D2 and D3 are not fully distinct in the Soviet tradition (nauchnost' entails theoretical generalization). Consider merging them into a single 'Didactic Architecture' dimension or explicitly modeling D2 as the static structure and D3 as the dynamic genetic method. D1's Western pole needs disentangling of epistemology from learning theory.\"\n}\n```",
+  "parsed": {
+    "dimensions": [
+      {
+        "id": "D1",
+        "importance": 4,
+        "clarity": 3,
+        "distinctiveness": 3,
+        "comment": "The Western pole conflates constructivist learning theory with epistemological constructivism; 'social realism' is an epistemological stance, not a pedagogical one."
+      },
+      {
+        "id": "D2",
+        "importance": 4,
+        "clarity": 4,
+        "distinctiveness": 3,
+        "comment": "Clear distinction between 'convergence' (topical coherence) and 'nauchnost'' (logical systematicity), though D2 and D3 are tightly coupled in the Soviet tradition."
+      },
+      {
+        "id": "D3",
+        "importance": 4,
+        "clarity": 4,
+        "distinctiveness": 2,
+        "comment": "Substantial overlap with D2: 'nauchnost'' (D2) dictates the logical structure that 'theoretical generalization' (D3) unfolds; they are two sides of the same didactic coin in Davydov."
+      },
+      {
+        "id": "D4",
+        "importance": 4,
+        "clarity": 4,
+        "distinctiveness": 4,
+        "comment": "The PCK vs. metodyka contrast is sharp, theoretically grounded, and non-redundant with content or logic dimensions."
+      },
+      {
+        "id": "D5",
+        "importance": 3,
+        "clarity": 3,
+        "distinctiveness": 3,
+        "comment": "The 'transfer vs. mastery' contrast is useful but the Western pole obscures the gap between reform rhetoric (transfer) and dominant practice (standardized testing)."
+      },
+      {
+        "id": "D6",
+        "importance": 3,
+        "clarity": 3,
+        "distinctiveness": 3,
+        "comment": "The 'human capital' strand in the West and 'workforce formation' in the USSR are functionally similar; the dimension overstates the ideological contrast."
+      },
+      {
+        "id": "D7",
+        "importance": 4,
+        "clarity": 4,
+        "distinctiveness": 4,
+        "comment": "Governance (framing strength) is a necessary structural condition that explains the fidelity of D2-D4 implementation; distinct from the pedagogical dimensions."
+      }
+    ],
+    "overall_comment": "The framework is strong but D2 and D3 are not fully distinct in the Soviet tradition (nauchnost' entails theoretical generalization). Consider merging them into a single 'Didactic Architecture' dimension or explicitly modeling D2 as the static structure and D3 as the dynamic genetic method. D1's Western pole needs disentangling of epistemology from learning theory."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T14:05:28"
+}

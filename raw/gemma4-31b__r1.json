@@ -1,0 +1,59 @@
+{
+  "id": "gemma4-31b",
+  "round": 1,
+  "channel": "ollama",
+  "model": "gemma4:31b-cloud",
+  "family": "Gemma",
+  "persona": "soviet_didactics_scholar",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"Psychological Basis of Learning\",\n      \"definition\": \"The underlying theory of cognitive development and the mechanism of mental growth (e.g., Piagetian stages vs. Vygotskian ZPD/internalization).\",\n      \"rationale\": \"The Soviet tradition is rooted in Cultural-Historical Psychology, which views learning as the internalization of social tools, a distinct axis from epistemology or pedagogy.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D1\", \"D2\"],\n      \"into\": \"Epistemological and Structural Basis\",\n      \"rationale\": \"In the Soviet tradition, nauchnost' (D2) is the direct operationalization of dialectical materialism (D1); they are not distinct joints but the theory and its structural manifestation.\"\n    }\n  ],\n  \"splits\": [],\n  \"rewrites\": [\n    {\n      \"id\": \"D3\",\n      \"suggested_definition\": \"The sequence of conceptual movement: whether learning proceeds from empirical observation to theoretical generalization or from the theoretical cell to empirical application.\",\n      \"rationale\": \"The 'concrete-to-abstract' label for the West is a caricature; many Western traditions use 'spiral' curricula that move both ways.\"\n    },\n    {\n      \"id\": \"D6\",\n      \"suggested_definition\": \"The teleology of education: the ultimate goal of the curriculum in relation to the state, the economy, and the individual.\",\n      \"rationale\": \"The current pole flattens the Soviet tradition by ignoring the 'polytechnic' ideal, which was about the holistic development of the human personality, not just workforce formation.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Internal Diversity of the 'Western' Pole\",\n      \"why\": \"The framework conflates US Common Core/NGSS (which is more 'big ideas' focused) with European traditions (e.g., French or German) which often retain more structural rigor.\"\n    },\n    {\n      \"construct\": \"The Role of the Textbook/Manual\",\n      \"why\": \"In the Soviet tradition, the 'Uchebnik' is a theoretically engineered tool for guiding mental activity, not just a resource, which differs fundamentally from Western textbook usage.\"\n    }\n  ],\n  \"overall_comment\": \"The framework is a strong start but suffers from a tendency to treat the Soviet tradition as a monolith and the Western tradition as purely constructivist, while overlapping the philosophical and structural dimensions.\"\n}\n```",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Psychological Basis of Learning",
+        "definition": "The underlying theory of cognitive development and the mechanism of mental growth (e.g., Piagetian stages vs. Vygotskian ZPD/internalization).",
+        "rationale": "The Soviet tradition is rooted in Cultural-Historical Psychology, which views learning as the internalization of social tools, a distinct axis from epistemology or pedagogy."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D1",
+          "D2"
+        ],
+        "into": "Epistemological and Structural Basis",
+        "rationale": "In the Soviet tradition, nauchnost' (D2) is the direct operationalization of dialectical materialism (D1); they are not distinct joints but the theory and its structural manifestation."
+      }
+    ],
+    "splits": [],
+    "rewrites": [
+      {
+        "id": "D3",
+        "suggested_definition": "The sequence of conceptual movement: whether learning proceeds from empirical observation to theoretical generalization or from the theoretical cell to empirical application.",
+        "rationale": "The 'concrete-to-abstract' label for the West is a caricature; many Western traditions use 'spiral' curricula that move both ways."
+      },
+      {
+        "id": "D6",
+        "suggested_definition": "The teleology of education: the ultimate goal of the curriculum in relation to the state, the economy, and the individual.",
+        "rationale": "The current pole flattens the Soviet tradition by ignoring the 'polytechnic' ideal, which was about the holistic development of the human personality, not just workforce formation."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Internal Diversity of the 'Western' Pole",
+        "why": "The framework conflates US Common Core/NGSS (which is more 'big ideas' focused) with European traditions (e.g., French or German) which often retain more structural rigor."
+      },
+      {
+        "construct": "The Role of the Textbook/Manual",
+        "why": "In the Soviet tradition, the 'Uchebnik' is a theoretically engineered tool for guiding mental activity, not just a resource, which differs fundamentally from Western textbook usage."
+      }
+    ],
+    "overall_comment": "The framework is a strong start but suffers from a tendency to treat the Soviet tradition as a monolith and the Western tradition as purely constructivist, while overlapping the philosophical and structural dimensions."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T13:55:47"
+}

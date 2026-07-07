@@ -1,0 +1,50 @@
+{
+  "id": "nemotron-3-super",
+  "round": 1,
+  "channel": "ollama",
+  "model": "nemotron-3-super:cloud",
+  "family": "Nemotron",
+  "persona": "mathematics_education_specialist",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "{\n  \"additions\": [\n    {\n      \"name\": \"Role of language and symbolic mediation\",\n      \"definition\": \"The extent to which curriculum treats scientific concepts as mediated through formal symbol systems, mathematical notation, and disciplinary language as tools for thinking, versus treating them as directly apprehensible through experience or inquiry.\",\n      \"rationale\": \"The Soviet tradition places strong emphasis on algebraic and symbolic mediation as central to theoretical generalisation, while Western traditions often prioritise embodied or experiential understanding before formalisation.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D1\", \"D2\"],\n      \"into\": \"Epistemological and knowledge structure\",\n      \"rationale\": \"Epistemological basis and knowledge structure are deeply intertwined: views on the nature of knowledge (D1) directly shape how content is organised (D2), making them difficult to separate analytically in curriculum comparison.\"\n    }\n  ],\n  \"splits\": [],\n  \"rewrites\": [\n    {\n      \"id\": \"D3\",\n      \"suggested_definition\": \"The assumed relationship between theoretical generalisation and concrete experience in instructional sequencing: whether theory precedes and guides the interpretation of experience, or emerges from reflection on concrete activity.\",\n      \"rationale\": \"The current definition oversimplifies the Davydovian approach as merely 'abstract-to-concrete'; it is better understood as a dialectical movement where theoretical relations are introduced first but only gain meaning through application to concrete problems.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Internal diversity within traditions\",\n      \"why\": \"Both poles risk caricature: the 'Western' pole overlooks strong realist and direct-instruction strands (e.g., Project Follow Through, Singapore adaptations), while the 'Soviet' pole ignores post-Soviet reforms and regional variations (e.g., Baltic vs. Central Asian implementations).\"\n    }\n  ],\n  \"overall_comment\": \"The framework usefully highlights contrasts but risks reifying traditions as monoliths. Merging D1 and D2 would reduce redundancy, while adding a dimension on symbolic mediation captures a key epistemic divergence. Revising D3 to reflect the dialectical nature of Davydovian abstraction would improve accuracy.\"\n}",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Role of language and symbolic mediation",
+        "definition": "The extent to which curriculum treats scientific concepts as mediated through formal symbol systems, mathematical notation, and disciplinary language as tools for thinking, versus treating them as directly apprehensible through experience or inquiry.",
+        "rationale": "The Soviet tradition places strong emphasis on algebraic and symbolic mediation as central to theoretical generalisation, while Western traditions often prioritise embodied or experiential understanding before formalisation."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D1",
+          "D2"
+        ],
+        "into": "Epistemological and knowledge structure",
+        "rationale": "Epistemological basis and knowledge structure are deeply intertwined: views on the nature of knowledge (D1) directly shape how content is organised (D2), making them difficult to separate analytically in curriculum comparison."
+      }
+    ],
+    "splits": [],
+    "rewrites": [
+      {
+        "id": "D3",
+        "suggested_definition": "The assumed relationship between theoretical generalisation and concrete experience in instructional sequencing: whether theory precedes and guides the interpretation of experience, or emerges from reflection on concrete activity.",
+        "rationale": "The current definition oversimplifies the Davydovian approach as merely 'abstract-to-concrete'; it is better understood as a dialectical movement where theoretical relations are introduced first but only gain meaning through application to concrete problems."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Internal diversity within traditions",
+        "why": "Both poles risk caricature: the 'Western' pole overlooks strong realist and direct-instruction strands (e.g., Project Follow Through, Singapore adaptations), while the 'Soviet' pole ignores post-Soviet reforms and regional variations (e.g., Baltic vs. Central Asian implementations)."
+      }
+    ],
+    "overall_comment": "The framework usefully highlights contrasts but risks reifying traditions as monoliths. Merging D1 and D2 would reduce redundancy, while adding a dimension on symbolic mediation captures a key epistemic divergence. Revising D3 to reflect the dialectical nature of Davydovian abstraction would improve accuracy."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T13:55:46"
+}

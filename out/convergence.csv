@@ -1,0 +1,8 @@
+item_type,item_id,icvi_r2,icvi_r3,iqr_imp_r2,iqr_imp_r3,delta_iqr_imp,stability_imp,median_dist_r2,median_dist_r3,iqr_dist_r2,iqr_dist_r3,stability_dist
+dimensions,D1,1.0,1.0,0.0,0.0,0.0,0.818,3.0,2.0,1.0,0.0,0.455
+dimensions,D2,1.0,1.0,0.0,0.0,0.0,0.909,3.0,3.0,0.0,1.0,0.636
+dimensions,D3,1.0,1.0,0.0,1.0,1.0,0.818,3.0,2.0,1.0,0.0,0.545
+dimensions,D4,1.0,1.0,1.0,0.0,-1.0,0.727,3.0,3.0,2.0,1.0,0.182
+dimensions,D5,1.0,1.0,0.0,0.0,0.0,1.0,3.0,4.0,1.0,1.0,0.545
+dimensions,D6,1.0,1.0,1.0,1.0,0.0,0.545,4.0,4.0,1.0,0.0,0.636
+dimensions,D7,1.0,1.0,1.0,0.0,-1.0,0.636,4.0,4.0,0.0,0.0,0.909

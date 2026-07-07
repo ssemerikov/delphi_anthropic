@@ -1,0 +1,77 @@
+{
+  "framework": "Refined seven-dimension framework for comparing Western and Soviet/post-Soviet STEM curriculum traditions",
+  "version": "vf",
+  "status": "refined and pre-validated by a simulated multi-model Delphi (NOT independently validated; the panel consisted of large language models, not human experts, and it also generated part of the instrument it rated)",
+  "consensus_rule": "importance I-CVI >= 0.78 (Lynn 1986) with IQR <= 1; distinctiveness reported separately via Aiken's V and median, as it is the discriminating dimension",
+  "validation_summary": {
+    "panelists": 11,
+    "model_families": 7,
+    "rounds": 3,
+    "s_cvi_ave_importance_r2": 1.0,
+    "s_cvi_ave_importance_r3": 1.0,
+    "importance_note": "Every dimension met the importance-consensus rule in both rounds (I-CVI = 1.0, modified kappa = 1.0); this ceiling is partly genuine and partly an artefact of LLM agreeableness and is therefore non-discriminating. The informative signal is DISTINCTIVENESS.",
+    "cross_family_means": {
+      "importance_range": "3.50-3.64",
+      "distinctiveness_range": "3.00-3.36",
+      "note": "Means are tightly clustered across all seven families; with several single-endpoint families and correlated Claude/Nemotron endpoints, these should be read as agreement among correlated model endpoints, not independent experts."
+    },
+    "wording_fixes_applied_after_round3": [
+      "D1 restricted to pure ontology of knowledge; the phrase 'the learner's route to knowledge' removed from the Western pole (it is a D3 concept-formation claim).",
+      "D3 reframed as the theory of concept formation; mainstream metodyka's empirical-to-theoretical sequencing foregrounded, with Davydov-Elkonin named as the experimental strand rather than the whole tradition.",
+      "D5 anchored to the espoused conception of valid evidence (transfer vs systematic mastery), treating the enacted testing regime as context.",
+      "D4 professional-knowledge conception retained; 'teacher discretion/autonomy' ceded to D7 to close the border.",
+      "All poles reworded to name the dominant strand and flag internal diversity."
+    ]
+  },
+  "dimensions": [
+    {
+      "id": "D1", "name": "Epistemological basis",
+      "definition": "The assumed ontological status of scientific knowledge: whether it is treated as a human construction warranted within communities of inquiry, or as an objective structure that theories asymptotically approximate. (Confined to ontology; how knowledge is organised is D2 and how it is formed in the learner is D3.)",
+      "western_pole": "Predominantly realist about the objects of science but constructivist about their warrant; strong realist strands also present (social realism / 'powerful knowledge', direct instruction).",
+      "soviet_pole": "Dialectical-materialist realism: an objective structure to be systematically approximated; constructivist reform strands appear after 1991.",
+      "validation": {"importance_icvi_r3": 1.0, "aiken_v_importance_r3": 1.0, "aiken_v_distinctiveness_r3": 0.364, "median_distinctiveness_r3": 2.0, "flag": "LOW distinctiveness - the panel judged D1 partly redundant with D2/D3; retained on importance grounds and tightened to pure ontology, but the overlap is acknowledged, not resolved."}
+    },
+    {
+      "id": "D2", "name": "Knowledge structure",
+      "definition": "The principle governing selection and organisation of disciplinary content, independent of teaching order: convergence around big ideas and practices versus nauchnost'/osnovy nauk (correspondence to the parent discipline's logical structure).",
+      "western_pole": "Big ideas, disciplinary core ideas, crosscutting concepts and practices (NRC 2012); coherence through convergence.",
+      "soviet_pole": "Scientific systematicity (nauchnost'): the school subject mirrors the logical structure of its parent science (osnovy nauk).",
+      "validation": {"importance_icvi_r3": 1.0, "aiken_v_importance_r3": 1.0, "aiken_v_distinctiveness_r3": 0.788, "median_distinctiveness_r3": 3.0, "flag": "The crispest member of the epistemic cluster; co-varies with D1's realism but retains independent analytic purchase."}
+    },
+    {
+      "id": "D3", "name": "Pedagogical logic",
+      "definition": "The theory of concept formation underlying instructional sequencing: whether generalisations are built empirically from cases (concrete-to-abstract) or by enriching an initial theoretical relation with particulars (theoretical generalisation, abstract-to-concrete).",
+      "western_pole": "Predominantly empirical/inductive, concrete-to-abstract, inquiry-first (the NGSS default; direct-instruction strands diverge).",
+      "soviet_pole": "Mainstream metodyka followed accessible, empirical-to-theoretical sequencing; the Davydov-Elkonin experimental strand privileged theoretical generalisation (abstract-to-concrete).",
+      "validation": {"importance_icvi_r3": 1.0, "aiken_v_importance_r3": 0.879, "aiken_v_distinctiveness_r3": 0.364, "median_distinctiveness_r3": 2.0, "flag": "LOW distinctiveness (lowest, with D1) - a minority argued for folding D3 into D2 or re-scoping it as an intra-Soviet contrast; the teacher-education persona argued it is the operative lever of each tradition and must be retained. Overlap acknowledged."}
+    },
+    {
+      "id": "D4", "name": "The teacher's role",
+      "definition": "The specialised professional knowledge attributed to the teacher: pedagogical transformation of content for sense-making (PCK) versus design of theoretically structured learning activity (metodyka). (Teacher discretion/autonomy is treated under D7.)",
+      "western_pole": "Facilitator/mediator equipped with pedagogical content knowledge (PCK); PCK is itself content-centred and partially converges with metodyka.",
+      "soviet_pole": "Expert designer of learning activity (uchebnaya deyatel'nost') with command of the theoretical structure of content; metodyka is the functional cousin of PCK.",
+      "validation": {"importance_icvi_r3": 1.0, "aiken_v_importance_r3": 0.697, "aiken_v_distinctiveness_r3": 0.515, "median_distinctiveness_r3": 3.0, "flag": "Moderate, widest disagreement (IQR 2 in R2): supporters hold professional-knowledge conception is a distinct axis; critics see overlap with D2/D3/D7. Border with D7 closed by moving teacher discretion to D7."}
+    },
+    {
+      "id": "D5", "name": "Assessment philosophy",
+      "definition": "The espoused conception of what counts as valid evidence of understanding: transfer to novel contexts versus mastery of systematic conceptual relationships. (The enacted testing regime is treated as context.)",
+      "western_pole": "Reform philosophy privileges performance-based transfer to novel situations (enacted practice remains dominated by standardized testing).",
+      "soviet_pole": "Mastery of systematic conceptual relations shown through logical sequence and precise definition (not rote); shifting toward competency-based assessment under reform.",
+      "validation": {"importance_icvi_r3": 1.0, "aiken_v_importance_r3": 0.667, "aiken_v_distinctiveness_r3": 0.848, "median_distinctiveness_r3": 4.0, "flag": "Distinct; clarity was docked in R3 for conflating espoused and enacted planes, now fixed by anchoring to the espoused conception."}
+    },
+    {
+      "id": "D6", "name": "Social purpose",
+      "definition": "The societal end that STEM education is understood to serve: individual agency and democratic citizenship versus collective scientific-technological capacity.",
+      "western_pole": "Individual agency and scientific literacy for democratic citizenship, alongside a strong human-capital/workforce-competitiveness strand.",
+      "soviet_pole": "Scientific-technological workforce formation for collective goals; shifting toward democratic citizenship under post-Soviet reform.",
+      "validation": {"importance_icvi_r3": 1.0, "aiken_v_importance_r3": 0.758, "aiken_v_distinctiveness_r3": 0.97, "median_distinctiveness_r3": 4.0, "flag": "Clearly distinct; the human-capital/workforce convergence is a difference of proportion, stated in-text to avoid caricature."}
+    },
+    {
+      "id": "D7", "name": "Curriculum governance and codification",
+      "definition": "The locus and material form of curricular authority - who fixes the curriculum and in what artefacts, and the strength of framing over selection, sequencing, pacing and evaluation (Bernstein). Includes teacher discretion.",
+      "western_pole": "Decentralised/standards-based; market textbooks; substantial teacher and district discretion (weaker framing).",
+      "soviet_pole": "Centralised state programme plus a unified textbook (uchebnik) and prescriptive methodological guidance (stronger framing); partial decentralisation after 1991.",
+      "validation": {"importance_icvi_r3": 1.0, "aiken_v_importance_r3": 1.0, "aiken_v_distinctiveness_r3": 1.0, "median_distinctiveness_r3": 4.0, "flag": "STRONGEST and most clearly non-redundant dimension (added after Round 1); the most authentically Bernsteinian axis."}
+    }
+  ]
+}

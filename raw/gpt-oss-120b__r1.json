@@ -1,0 +1,69 @@
+{
+  "id": "gpt-oss-120b",
+  "round": 1,
+  "channel": "ollama",
+  "model": "gpt-oss:120b-cloud",
+  "family": "GPT-OSS",
+  "persona": "western_science_ed_researcher",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"Curricular governance and standardization\",\n      \"definition\": \"Degree of centralization, state control, and local autonomy in curriculum design, adoption, and revision.\",\n      \"rationale\": \"Captures a major systemic difference not addressed by the existing dimensions.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D2\", \"D3\"],\n      \"into\": \"Curricular coherence and instructional sequencing\",\n      \"rationale\": \"Both dimensions describe how content is organized and the direction of abstraction, leading to redundancy.\"\n    }\n  ],\n  \"splits\": [\n    {\n      \"id\": \"D1\",\n      \"into\": [\"D1a\", \"D1b\"],\n      \"rationale\": \"Separates the philosophical stance on scientific knowledge from the implied learner epistemology.\"\n    }\n  ],\n  \"rewrites\": [\n    {\n      \"id\": \"D1\",\n      \"suggested_definition\": \"The philosophical stance on the nature of scientific knowledge (realist vs constructivist) and the implied learner epistemology (knowledge as given vs negotiated).\",\n      \"rationale\": \"Current definition conflates two distinct ideas.\"\n    },\n    {\n      \"id\": \"D3\",\n      \"suggested_definition\": \"The instructional sequencing principle that determines whether learning progresses from concrete experiences toward abstract concepts or begins with abstract principles that are later instantiated.\",\n      \"rationale\": \"Clarifies directionality and links to pedagogy.\"\n    },\n    {\n      \"id\": \"D6\",\n      \"suggested_definition\": \"The overarching societal goal of STEM education, ranging from individual empowerment and democratic participation to collective technological capacity and economic development.\",\n      \"rationale\": \"Broadens the pole to reflect multiple Western and Soviet aims.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Ideological‑political context\",\n      \"why\": \"Both traditions are shaped by broader ideological forces (e.g., liberal democracy vs Marxist‑Leninist doctrine) that influence curriculum goals and content.\"\n    }\n  ],\n  \"overall_comment\": \"The six dimensions cover many salient contrasts but overlap between knowledge organization and instructional logic, and they omit systemic governance and ideological context; splitting epistemology into content vs learner stance and merging D2/D3 improves clarity and parsimony.\"\n}\n```",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Curricular governance and standardization",
+        "definition": "Degree of centralization, state control, and local autonomy in curriculum design, adoption, and revision.",
+        "rationale": "Captures a major systemic difference not addressed by the existing dimensions."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D2",
+          "D3"
+        ],
+        "into": "Curricular coherence and instructional sequencing",
+        "rationale": "Both dimensions describe how content is organized and the direction of abstraction, leading to redundancy."
+      }
+    ],
+    "splits": [
+      {
+        "id": "D1",
+        "into": [
+          "D1a",
+          "D1b"
+        ],
+        "rationale": "Separates the philosophical stance on scientific knowledge from the implied learner epistemology."
+      }
+    ],
+    "rewrites": [
+      {
+        "id": "D1",
+        "suggested_definition": "The philosophical stance on the nature of scientific knowledge (realist vs constructivist) and the implied learner epistemology (knowledge as given vs negotiated).",
+        "rationale": "Current definition conflates two distinct ideas."
+      },
+      {
+        "id": "D3",
+        "suggested_definition": "The instructional sequencing principle that determines whether learning progresses from concrete experiences toward abstract concepts or begins with abstract principles that are later instantiated.",
+        "rationale": "Clarifies directionality and links to pedagogy."
+      },
+      {
+        "id": "D6",
+        "suggested_definition": "The overarching societal goal of STEM education, ranging from individual empowerment and democratic participation to collective technological capacity and economic development.",
+        "rationale": "Broadens the pole to reflect multiple Western and Soviet aims."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Ideological‑political context",
+        "why": "Both traditions are shaped by broader ideological forces (e.g., liberal democracy vs Marxist‑Leninist doctrine) that influence curriculum goals and content."
+      }
+    ],
+    "overall_comment": "The six dimensions cover many salient contrasts but overlap between knowledge organization and instructional logic, and they omit systemic governance and ideological context; splitting epistemology into content vs learner stance and merging D2/D3 improves clarity and parsimony."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T13:55:27"
+}

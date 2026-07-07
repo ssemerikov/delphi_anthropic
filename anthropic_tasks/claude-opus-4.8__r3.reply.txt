@@ -1,0 +1,14 @@
+```json
+{
+  "dimensions": [
+    {"id": "D1", "importance": 4, "clarity": 3, "distinctiveness": 2, "comment": "I converge with the majority that D1 is foundational yet, as worded, bleeds into D3 (the Western pole's 'learner's route to knowledge' is a pedagogical-logic claim, not an ontological one); I keep distinctiveness low until D1 is restricted to pure ontology, at which point a realist favouring concrete-to-abstract inquiry would genuinely dissociate it."},
+    {"id": "D2", "importance": 4, "clarity": 4, "distinctiveness": 3, "comment": "The crispest member of the epistemic cluster (nauchnost'/osnovy nauk vs big ideas and practices); it co-varies with D1's realism but retains independent analytic purchase, so I hold distinctiveness above D1/D3."},
+    {"id": "D3", "importance": 3, "clarity": 3, "distinctiveness": 2, "comment": "I revise toward the group: sequencing logic is largely a derivative of knowledge structure (D2), and resting the Soviet pole on the minority Davydov-Elkonin strand while conceding mainstream metodyka was itself empirical-to-theoretical collapses much of the intended contrast."},
+    {"id": "D4", "importance": 3, "clarity": 3, "distinctiveness": 3, "comment": "Minority position retained: the conception of teacher professional knowledge is a genuinely separate axis and not reducible to D2/D3, though the definition's own admission that PCK and metodyka 'partially converge' plus the D7 overlap on teacher discretion keep me from rating it higher."},
+    {"id": "D5", "importance": 3, "clarity": 3, "distinctiveness": 3, "comment": "Distinct enough on the group's evidence, but I dock clarity because the Western pole mixes espoused reform philosophy (transfer) with enacted practice (standardized testing); the dimension should commit to one plane."},
+    {"id": "D6", "importance": 3, "clarity": 4, "distinctiveness": 4, "comment": "Clearly distinct and I concur with the panel; the only caveat is that the Western human-capital and Soviet workforce-formation strands are functionally similar, making the contrast one of proportion rather than kind."},
+    {"id": "D7", "importance": 4, "clarity": 4, "distinctiveness": 4, "comment": "The strongest and most authentically Bernsteinian axis (uchebnik vs market textbooks, differential framing); I keep it highest despite a minor border with D4 on teacher discretion, since locus of curricular authority is not reducible to any epistemic dimension."}
+  ],
+  "overall_comment": "After feedback I converge on high importance across all seven dimensions, but the epistemic cluster (D1-D3) remains partly redundant: I recommend restricting D1 to pure ontology and either dropping D3 or reframing it, given the mainstream-metodyka concession, while D2 survives as the cluster's crisp core. The governance-social-purpose-assessment end (D7, D6, D5) is where the framework earns its non-redundancy, and D4 I keep as a defensible minority-endorsed separate axis."
+}
+```

@@ -1,0 +1,92 @@
+{
+  "id": "claude-fable-5",
+  "round": 1,
+  "channel": "anthropic_agent",
+  "model": "fable",
+  "family": "Claude",
+  "persona": "teacher_educator",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"Curriculum codification and authority\",\n      \"definition\": \"The artefacts and institutions through which the curriculum is fixed and controlled: a single state programma with a stable, long-lived textbook (uchebnik) and prescriptive methodical guidance, versus standards frameworks interpreted through market textbooks and district/teacher discretion.\",\n      \"rationale\": \"The stable textbook-plus-programma apparatus is arguably the most distinctive material feature of the Soviet tradition and no current dimension captures who fixes curriculum and in what form.\"\n    },\n    {\n      \"name\": \"Theory of the learner and ability\",\n      \"definition\": \"The assumed relation between teaching and development: obuchenie-led development in which well-designed instruction creates ability in all students within a unified school, versus a psychometric-developmental view in which readiness and ability differences warrant tracking, differentiation, and individualised pathways.\",\n      \"rationale\": \"The Vygotskian claim that instruction leads development versus the Piagetian/psychometric claim that development constrains instruction is a foundational axis of divergence not reducible to epistemology or pedagogy.\"\n    },\n    {\n      \"name\": \"Teacher preparation and the institutional status of subject didactics\",\n      \"definition\": \"Where and how the knowledge needed to teach the subject is produced and transmitted: metodyka prepodavaniya as a named scientific discipline with university chairs, dissertations, and codified handbooks, versus PCK as a research construct layered onto generic methods courses and practicum-based craft learning.\",\n      \"rationale\": \"D4 describes the teacher's classroom function but nothing captures the radically different systems that produce teachers, which for a comparison of curriculum traditions is where enactment capacity is actually determined.\"\n    }\n  ],\n  \"merges\": [],\n  \"splits\": [\n    {\n      \"id\": \"D4\",\n      \"into\": [\"Teacher's professional knowledge base\", \"Teacher's curricular agency\"],\n      \"rationale\": \"D4 conflates what the teacher is expected to know (PCK versus command of theoretical content structure) with how much curricular autonomy the teacher exercises (curriculum-maker/adapter versus skilled enactor of a prescribed programma), and these vary independently across the two traditions.\"\n    }\n  ],\n  \"rewrites\": [\n    {\n      \"id\": \"D4\",\n      \"suggested_definition\": \"The teacher's professional knowledge and function: is the teacher's specialised expertise conceived as pedagogical transformation of content for diverse learners' sense-making, or as design of theoretically structured learning activity from command of the discipline's conceptual architecture?\",\n      \"rationale\": \"Placing PCK under a 'facilitator' pole is a category error: Shulman's PCK was precisely a content-centred reaction against pedagogy-only views and is the closest Western cousin of metodyka, so the current wording manufactures a contrast where there is partial convergence.\"\n    },\n    {\n      \"id\": \"D3\",\n      \"suggested_definition\": \"The theory of concept formation underlying instructional sequencing: whether generalisations are built empirically upward from cases and phenomena, or developed by enriching an initial general theoretical relation ('germ cell') with particulars.\",\n      \"rationale\": \"Attributing the abstract-to-concrete ascent to the Soviet tradition as such caricatures it, because Davydov's system was an experimental critique of the mainstream Soviet school, whose metodyka followed the didactic principles of accessibility and 'from the known to the unknown, simple to complex'.\"\n    },\n    {\n      \"id\": \"D2\",\n      \"suggested_definition\": \"The principle governing selection and organisation of content: convergence around a small set of big ideas and practices, versus nauchnost' understood as correspondence of the school subject to the logical structure of the parent science (osnovy nauk), independent of the order in which it is taught.\",\n      \"rationale\": \"The clause 'each concept logically derived from the preceding one' smuggles instructional sequence into a content-structure dimension and is the main source of the apparent D2/D3 redundancy.\"\n    },\n    {\n      \"id\": \"D1\",\n      \"suggested_definition\": \"The assumed ontological status of scientific knowledge and its relation to the learner's existing conceptions, acknowledging that within each tradition realist and constructivist strands coexist.\",\n      \"rationale\": \"The Western pole is inaccurate as written: the influential conceptual-change tradition (Posner et al.) explicitly treats prior conceptions as misconceptions to be replaced, so 'engaged rather than corrected' describes only one Western strand.\"\n    },\n    {\n      \"id\": \"D5\",\n      \"suggested_definition\": \"What counts as valid evidence of understanding and through what assessment regime it is elicited: transfer-oriented performance rhetoric operating within a psychometric, high-stakes standardized-testing accountability system, versus mastery of systematic conceptual relations elicited through teacher-controlled oral examination and the otsenka culture.\",\n      \"rationale\": \"The Western pole describes the aspirational assessment literature rather than the dominant multiple-choice accountability practice, and the reform-drift clause ('shifting toward competency-based') belongs to a historical narrative, not a pole definition.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Western internal diversity: direct instruction, Core Knowledge, and cognitive-load strands\",\n      \"why\": \"These influential Anglo-American movements sit on the 'Soviet' side of D2/D3, so the Western pole flattens the tradition and weakens the framework's discriminant validity.\"\n    },\n    {\n      \"construct\": \"Soviet internal diversity: mainstream metodyka versus Zankov/Davydov experimental systems\",\n      \"why\": \"Using Davydov and uchebnaya deyatel'nost' as the Soviet pole conflates a contested reform theory with the mass practice it criticised.\"\n    },\n    {\n      \"construct\": \"The olympiad/kruzhok/specialized-school ecosystem\",\n      \"why\": \"The Soviet STEM tradition ran an elite-formation channel alongside the unified school, and D6's 'collective workforce formation' pole misses this dual structure.\"\n    },\n    {\n      \"construct\": \"Disciplinary granularity within STEM\",\n      \"why\": \"The framework treats STEM as a monolith, but metodyka of mathematics and of physics diverge (e.g., the zadachnik problem-set culture is mathematics-specific), so dimensions should state at what grain the comparison holds.\"\n    }\n  ],\n  \"overall_comment\": \"On the reviewers' central question: D1, D2, and D3 do carve at distinct joints — ontology of knowledge, principle of content organisation, and theory of concept formation — and the mainstream Soviet school itself proves they dissociate, being realist in epistemology (D1 Soviet) yet largely empirical-inductive in sequence (D3 Western); the apparent redundancy is an artefact of the drafting, in which all three Soviet poles restate 'theory first', so I recommend the rewrites above rather than a merger. The framework's larger weaknesses are sufficiency, not redundancy: it omits curriculum codification, teacher preparation, and the theory of the learner, and its poles repeatedly mistake one reform strand (Davydov, performance assessment, facilitation) for a whole tradition.\"\n}\n```\n",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Curriculum codification and authority",
+        "definition": "The artefacts and institutions through which the curriculum is fixed and controlled: a single state programma with a stable, long-lived textbook (uchebnik) and prescriptive methodical guidance, versus standards frameworks interpreted through market textbooks and district/teacher discretion.",
+        "rationale": "The stable textbook-plus-programma apparatus is arguably the most distinctive material feature of the Soviet tradition and no current dimension captures who fixes curriculum and in what form."
+      },
+      {
+        "name": "Theory of the learner and ability",
+        "definition": "The assumed relation between teaching and development: obuchenie-led development in which well-designed instruction creates ability in all students within a unified school, versus a psychometric-developmental view in which readiness and ability differences warrant tracking, differentiation, and individualised pathways.",
+        "rationale": "The Vygotskian claim that instruction leads development versus the Piagetian/psychometric claim that development constrains instruction is a foundational axis of divergence not reducible to epistemology or pedagogy."
+      },
+      {
+        "name": "Teacher preparation and the institutional status of subject didactics",
+        "definition": "Where and how the knowledge needed to teach the subject is produced and transmitted: metodyka prepodavaniya as a named scientific discipline with university chairs, dissertations, and codified handbooks, versus PCK as a research construct layered onto generic methods courses and practicum-based craft learning.",
+        "rationale": "D4 describes the teacher's classroom function but nothing captures the radically different systems that produce teachers, which for a comparison of curriculum traditions is where enactment capacity is actually determined."
+      }
+    ],
+    "merges": [],
+    "splits": [
+      {
+        "id": "D4",
+        "into": [
+          "Teacher's professional knowledge base",
+          "Teacher's curricular agency"
+        ],
+        "rationale": "D4 conflates what the teacher is expected to know (PCK versus command of theoretical content structure) with how much curricular autonomy the teacher exercises (curriculum-maker/adapter versus skilled enactor of a prescribed programma), and these vary independently across the two traditions."
+      }
+    ],
+    "rewrites": [
+      {
+        "id": "D4",
+        "suggested_definition": "The teacher's professional knowledge and function: is the teacher's specialised expertise conceived as pedagogical transformation of content for diverse learners' sense-making, or as design of theoretically structured learning activity from command of the discipline's conceptual architecture?",
+        "rationale": "Placing PCK under a 'facilitator' pole is a category error: Shulman's PCK was precisely a content-centred reaction against pedagogy-only views and is the closest Western cousin of metodyka, so the current wording manufactures a contrast where there is partial convergence."
+      },
+      {
+        "id": "D3",
+        "suggested_definition": "The theory of concept formation underlying instructional sequencing: whether generalisations are built empirically upward from cases and phenomena, or developed by enriching an initial general theoretical relation ('germ cell') with particulars.",
+        "rationale": "Attributing the abstract-to-concrete ascent to the Soviet tradition as such caricatures it, because Davydov's system was an experimental critique of the mainstream Soviet school, whose metodyka followed the didactic principles of accessibility and 'from the known to the unknown, simple to complex'."
+      },
+      {
+        "id": "D2",
+        "suggested_definition": "The principle governing selection and organisation of content: convergence around a small set of big ideas and practices, versus nauchnost' understood as correspondence of the school subject to the logical structure of the parent science (osnovy nauk), independent of the order in which it is taught.",
+        "rationale": "The clause 'each concept logically derived from the preceding one' smuggles instructional sequence into a content-structure dimension and is the main source of the apparent D2/D3 redundancy."
+      },
+      {
+        "id": "D1",
+        "suggested_definition": "The assumed ontological status of scientific knowledge and its relation to the learner's existing conceptions, acknowledging that within each tradition realist and constructivist strands coexist.",
+        "rationale": "The Western pole is inaccurate as written: the influential conceptual-change tradition (Posner et al.) explicitly treats prior conceptions as misconceptions to be replaced, so 'engaged rather than corrected' describes only one Western strand."
+      },
+      {
+        "id": "D5",
+        "suggested_definition": "What counts as valid evidence of understanding and through what assessment regime it is elicited: transfer-oriented performance rhetoric operating within a psychometric, high-stakes standardized-testing accountability system, versus mastery of systematic conceptual relations elicited through teacher-controlled oral examination and the otsenka culture.",
+        "rationale": "The Western pole describes the aspirational assessment literature rather than the dominant multiple-choice accountability practice, and the reform-drift clause ('shifting toward competency-based') belongs to a historical narrative, not a pole definition."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Western internal diversity: direct instruction, Core Knowledge, and cognitive-load strands",
+        "why": "These influential Anglo-American movements sit on the 'Soviet' side of D2/D3, so the Western pole flattens the tradition and weakens the framework's discriminant validity."
+      },
+      {
+        "construct": "Soviet internal diversity: mainstream metodyka versus Zankov/Davydov experimental systems",
+        "why": "Using Davydov and uchebnaya deyatel'nost' as the Soviet pole conflates a contested reform theory with the mass practice it criticised."
+      },
+      {
+        "construct": "The olympiad/kruzhok/specialized-school ecosystem",
+        "why": "The Soviet STEM tradition ran an elite-formation channel alongside the unified school, and D6's 'collective workforce formation' pole misses this dual structure."
+      },
+      {
+        "construct": "Disciplinary granularity within STEM",
+        "why": "The framework treats STEM as a monolith, but metodyka of mathematics and of physics diverge (e.g., the zadachnik problem-set culture is mathematics-specific), so dimensions should state at what grain the comparison holds."
+      }
+    ],
+    "overall_comment": "On the reviewers' central question: D1, D2, and D3 do carve at distinct joints — ontology of knowledge, principle of content organisation, and theory of concept formation — and the mainstream Soviet school itself proves they dissociate, being realist in epistemology (D1 Soviet) yet largely empirical-inductive in sequence (D3 Western); the apparent redundancy is an artefact of the drafting, in which all three Soviet poles restate 'theory first', so I recommend the rewrites above rather than a merger. The framework's larger weaknesses are sufficiency, not redundancy: it omits curriculum codification, teacher preparation, and the theory of the learner, and its poles repeatedly mistake one reform strand (Davydov, performance assessment, facilitation) for a whole tradition."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T14:01:35"
+}

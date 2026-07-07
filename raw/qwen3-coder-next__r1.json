@@ -1,0 +1,74 @@
+{
+  "id": "qwen3-coder-next",
+  "round": 1,
+  "channel": "ollama",
+  "model": "qwen3-coder-next:cloud",
+  "family": "Qwen",
+  "persona": "comparative_education_scholar",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"Historical-ideological grounding\",\n      \"definition\": \"The explicit or implicit ideological or philosophical commitments that shape curriculum aims, content selection, and authority structures in STEM education.\",\n      \"rationale\": \"The framework currently conflates epistemology with social purpose, but the Soviet tradition is deeply tied to Marxist-Leninist ideology (e.g., dialectical materialism, collectivist ethics), while the Anglo-American tradition draws from multiple competing philosophies (e.g., liberalism, progressivism, neoliberalism), and this distinction is not captured by D1 or D6 alone.\"\n    },\n    {\n      \"name\": \"Curriculum authority and standardisation\",\n      \"definition\": \"The degree and mechanism of centralised control over curriculum design, implementation, and evaluation—including the role of state vs. professional bodies, textbooks, and local schools.\",\n      \"rationale\": \"The Soviet tradition featured highly centralised, top-down curriculum control (e.g., unified GKOs, mandatory textbooks), whereas the Anglo-American tradition exhibits fragmentation (e.g., state standards, district adoption, teacher autonomy), a contrast orthogonal to epistemology or pedagogy.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D1\", \"D2\", \"D3\"],\n      \"into\": \"Epistemological-ontological axis\",\n      \"rationale\": \"D1 (epistemological basis), D2 (knowledge structure), and D3 (pedagogical logic) are deeply interdependent: the view of knowledge (D1) directly determines how it is structured (D2) and how it must be taught (D3), and conflating them obscures whether variation is causal or correlative.\"\n    }\n  ],\n  \"splits\": [\n    {\n      \"id\": \"D6\",\n      \"into\": [\"D6a: Educational aims (individual vs. collective ends)\", \"D6b: Political-ideological framing (e.g., socialist realism vs. liberal pluralism)\"],\n      \"rationale\": \"D6 conflates normative aims (e.g., citizenship vs. workforce) with ideological framing (e.g., how those aims are justified), which have distinct historical trajectories and policy implications—especially in post-Soviet contexts where aims shifted without ideological realignment.\"\n    }\n  ],\n  \"rewrites\": [\n    {\n      \"id\": \"D2\",\n      \"suggested_definition\": \"The organising principle by which disciplinary content is selected, sequenced, and integrated into the curriculum—specifically, whether coherence is achieved through convergence on big ideas and practices (Western) or through logical-theoretical derivation from first principles (Soviet nauchnost').\",\n      \"rationale\": \"Original definition risks reifying 'coherence-through-convergence' as a Western monolith, ignoring internal diversity (e.g., traditionalist vs. constructivist Western approaches); the rewrite clarifies that 'convergence' refers to specific modern frameworks (e.g., NGSS) and distinguishes it from nauchnost' as a distinct epistemic tradition.\"\n    },\n    {\n      \"id\": \"D4\",\n      \"suggested_definition\": \"The professional knowledge and functional orientation expected of teachers in relation to disciplinary content and pedagogy—specifically, whether expertise is defined by mastery of pedagogical content knowledge (PCK) for responsive facilitation (Western) or by command of theoretical structure and systematic activity design (Soviet/uchebnaya deyatel'nost').\",\n      \"rationale\": \"Original phrasing overstates Western teachers as 'facilitators' while ignoring strong accountability-driven, standards-aligned models; the rewrite better captures internal variation and avoids caricature.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Role of language and semiotic tools\",\n      \"why\": \"Both traditions differ sharply in how they treat scientific language (e.g., Soviet emphasis on precise terminology and formal definitions vs. Anglo-American focus on vernacular discourse and argumentation); this is embedded in pedagogy and assessment but not captured by existing dimensions.\"\n    },\n    {\n      \"construct\": \"Internal heterogeneity within traditions\",\n      \"why\": \"The 'Western' pole flattens U.S., UK, Canada, Australia, and New Zealand into one tradition, ignoring divergent national curricula (e.g., UK's more traditionalist traditions vs. U.S. progressivism); similarly, 'Soviet/post-Soviet' ignores differences between Russia, Eastern Europe, and Central Asia, and pre- vs. post-1991 shifts.\"\n    }\n  ],\n  \"overall_comment\": \"The framework is conceptually rich but over-partitions epistemology into three dimensions that function as a single axis, while omitting structural (centralisation) and semiotic (language) axes critical to cross-tradition comparison. Merging D1–D3 and adding two new dimensions would improve necessity, sufficiency, and non-redundancy.\"\n}\n```",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Historical-ideological grounding",
+        "definition": "The explicit or implicit ideological or philosophical commitments that shape curriculum aims, content selection, and authority structures in STEM education.",
+        "rationale": "The framework currently conflates epistemology with social purpose, but the Soviet tradition is deeply tied to Marxist-Leninist ideology (e.g., dialectical materialism, collectivist ethics), while the Anglo-American tradition draws from multiple competing philosophies (e.g., liberalism, progressivism, neoliberalism), and this distinction is not captured by D1 or D6 alone."
+      },
+      {
+        "name": "Curriculum authority and standardisation",
+        "definition": "The degree and mechanism of centralised control over curriculum design, implementation, and evaluation—including the role of state vs. professional bodies, textbooks, and local schools.",
+        "rationale": "The Soviet tradition featured highly centralised, top-down curriculum control (e.g., unified GKOs, mandatory textbooks), whereas the Anglo-American tradition exhibits fragmentation (e.g., state standards, district adoption, teacher autonomy), a contrast orthogonal to epistemology or pedagogy."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "into": "Epistemological-ontological axis",
+        "rationale": "D1 (epistemological basis), D2 (knowledge structure), and D3 (pedagogical logic) are deeply interdependent: the view of knowledge (D1) directly determines how it is structured (D2) and how it must be taught (D3), and conflating them obscures whether variation is causal or correlative."
+      }
+    ],
+    "splits": [
+      {
+        "id": "D6",
+        "into": [
+          "D6a: Educational aims (individual vs. collective ends)",
+          "D6b: Political-ideological framing (e.g., socialist realism vs. liberal pluralism)"
+        ],
+        "rationale": "D6 conflates normative aims (e.g., citizenship vs. workforce) with ideological framing (e.g., how those aims are justified), which have distinct historical trajectories and policy implications—especially in post-Soviet contexts where aims shifted without ideological realignment."
+      }
+    ],
+    "rewrites": [
+      {
+        "id": "D2",
+        "suggested_definition": "The organising principle by which disciplinary content is selected, sequenced, and integrated into the curriculum—specifically, whether coherence is achieved through convergence on big ideas and practices (Western) or through logical-theoretical derivation from first principles (Soviet nauchnost').",
+        "rationale": "Original definition risks reifying 'coherence-through-convergence' as a Western monolith, ignoring internal diversity (e.g., traditionalist vs. constructivist Western approaches); the rewrite clarifies that 'convergence' refers to specific modern frameworks (e.g., NGSS) and distinguishes it from nauchnost' as a distinct epistemic tradition."
+      },
+      {
+        "id": "D4",
+        "suggested_definition": "The professional knowledge and functional orientation expected of teachers in relation to disciplinary content and pedagogy—specifically, whether expertise is defined by mastery of pedagogical content knowledge (PCK) for responsive facilitation (Western) or by command of theoretical structure and systematic activity design (Soviet/uchebnaya deyatel'nost').",
+        "rationale": "Original phrasing overstates Western teachers as 'facilitators' while ignoring strong accountability-driven, standards-aligned models; the rewrite better captures internal variation and avoids caricature."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Role of language and semiotic tools",
+        "why": "Both traditions differ sharply in how they treat scientific language (e.g., Soviet emphasis on precise terminology and formal definitions vs. Anglo-American focus on vernacular discourse and argumentation); this is embedded in pedagogy and assessment but not captured by existing dimensions."
+      },
+      {
+        "construct": "Internal heterogeneity within traditions",
+        "why": "The 'Western' pole flattens U.S., UK, Canada, Australia, and New Zealand into one tradition, ignoring divergent national curricula (e.g., UK's more traditionalist traditions vs. U.S. progressivism); similarly, 'Soviet/post-Soviet' ignores differences between Russia, Eastern Europe, and Central Asia, and pre- vs. post-1991 shifts."
+      }
+    ],
+    "overall_comment": "The framework is conceptually rich but over-partitions epistemology into three dimensions that function as a single axis, while omitting structural (centralisation) and semiotic (language) axes critical to cross-tradition comparison. Merging D1–D3 and adding two new dimensions would improve necessity, sufficiency, and non-redundancy."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T13:55:58"
+}

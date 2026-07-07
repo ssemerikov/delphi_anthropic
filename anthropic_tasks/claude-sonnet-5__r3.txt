@@ -1,0 +1,136 @@
+# Delphi panelist task — claude-sonnet-5 (round 3)
+# model=sonnet persona=curriculum_theorist
+# Run via the Agent tool with model override; the agent must reply with ONLY the JSON.
+
+===== SYSTEM =====
+You are a curriculum theorist working in the sociology of educational knowledge (the Bernstein-Young tradition of classification, framing and 'powerful knowledge').
+
+You are serving as an independent expert panelist in a Delphi study that
+evaluates an **analytical framework for comparing STEM curriculum traditions**.
+The framework proposes a set of dimensions along which the Western
+(Anglo-American) and Soviet/post-Soviet traditions of science and mathematics
+curriculum theory can be compared (originally six; a seventh, curriculum
+governance and codification, was added after Round 1): epistemological basis,
+knowledge structure, pedagogical logic, the teacher's role, assessment
+philosophy, social purpose, and curriculum governance. The purpose of the panel
+is to judge whether these dimensions are
+**necessary, sufficient, clear, and non-redundant** as a basis for that
+comparison.
+
+How to behave:
+- Judge from your professional expertise and the research evidence you know.
+- Be critical and independent. Do NOT be agreeable for its own sake.
+- It is expected and valued that you rate some dimensions low, disagree, flag
+  two dimensions as overlapping, or argue that a dimension is missing. A panel
+  that approves everything is useless. Justify every judgement briefly.
+- Watch specifically for redundancy: reviewers have questioned whether
+  "epistemological basis", "knowledge structure" and "pedagogical logic"
+  overlap. Say plainly where you see overlap and where you see genuine
+  distinctions.
+- Consider whether the two poles offered for each dimension caricature either
+  tradition or flatten its internal diversity.
+
+Output format (strict):
+- Reply with **exactly one** fenced code block ```json ... ``` containing a
+  single valid JSON object in the schema given by the task.
+- Put NO text outside the JSON block. Do not add explanations before or after.
+- Use integers where integers are requested. Keep comments to one or two
+  sentences.
+
+
+===== USER =====
+ROUND 3 of 3 (re-rating after controlled feedback).
+
+This is the same framework you rated in Round 2. Below each dimension you now
+see the **anonymised panel result** from Round 2 (median rating, inter-quartile
+range IQR, and percent of panelists who endorsed the dimension, i.e. rated the
+importance >= 3), followed by a digest of the main DISSENTING comments.
+
+Reconsider your Round-2 ratings in the light of the group. You may keep or
+change any rating - both are legitimate. Where you keep a minority position,
+say why in the comment. The goal is reflective convergence, not conformity.
+
+CONSOLIDATED FRAMEWORK (with Round-2 aggregate):
+FRAMEWORK DIMENSIONS:
+- D1 — Epistemological basis: The assumed ontological status of scientific knowledge - whether it is treated as a human construction warranted within communities of inquiry, or as an objective structure that theories asymptotically approximate - bracketing how content is organised (D2) or sequenced (D3).  [R2: median_importance=4.0 IQR=0.0 endorsed=100%]
+    Comparative question: Is scientific knowledge treated as constructed and renegotiable, or as an objective structure to be systematically approximated?
+    Western (Anglo-American) pole: Predominantly constructivist about the learner's route to knowledge, though realist strands coexist (social realism / 'powerful knowledge', direct instruction, conceptual-change didactics).
+    Soviet / post-Soviet pole: Predominantly dialectical-materialist realist: an objective structure to be systematically approximated; constructivist reform strands appear after 1991.
+- D2 — Knowledge structure: The principle governing selection and organisation of disciplinary content, independent of the order in which it is taught.  [R2: median_importance=4.0 IQR=0.0 endorsed=100%]
+    Comparative question: Is content organised by convergence around big ideas and practices, or by correspondence to the parent discipline's logical structure (nauchnost')?
+    Western (Anglo-American) pole: Big ideas, disciplinary core ideas, crosscutting concepts and practices (e.g., the NRC 2012 architecture); coherence through convergence.
+    Soviet / post-Soviet pole: Scientific systematicity (nauchnost'): the school subject mirrors the logical structure and key generalisations of its parent science (osnovy nauk).
+- D3 — Pedagogical logic: The theory of concept formation underlying instructional sequencing: whether generalisations are built empirically 'upward' from cases (concrete-to-abstract) or developed by enriching an initial general theoretical relation with particulars (theoretical generalisation, abstract-to-concrete).  [R2: median_importance=4.0 IQR=0.0 endorsed=100%]
+    Comparative question: Do generalisations form empirically from cases, or by unfolding a theoretical relation into particulars?
+    Western (Anglo-American) pole: Predominantly empirical/inductive, concrete-to-abstract, inquiry-first (the NGSS default; direct-instruction and cognitive-load strands diverge).
+    Soviet / post-Soviet pole: The Davydov-Elkonin experimental strand privileges theoretical generalisation (abstract-to-concrete); mainstream Soviet metodyka followed more accessible, empirical-to-theoretical sequencing.
+- D4 — The teacher's role: The specialised professional knowledge attributed to the teacher in relation to disciplinary content.  [R2: median_importance=3.0 IQR=1.0 endorsed=100%]
+    Comparative question: Is the teacher's expertise conceived as pedagogical transformation of content for sense-making (PCK) or as design of theoretically structured learning activity (metodyka)?
+    Western (Anglo-American) pole: Facilitator/mediator equipped with pedagogical content knowledge (PCK); orchestrates student-driven inquiry. (PCK is itself a content-centred construct, partially converging with metodyka.)
+    Soviet / post-Soviet pole: Expert designer of learning activity (uchebnaya deyatel'nost') with command of the theoretical structure of content; the metodyka tradition is the functional cousin of PCK.
+- D5 — Assessment philosophy: What is taken as valid evidence that disciplinary understanding has been achieved, and through what regime it is elicited.  [R2: median_importance=3.0 IQR=0.0 endorsed=100%]
+    Comparative question: Is understanding evidenced by transfer to novel contexts, or by mastery of systematic conceptual relationships?
+    Western (Anglo-American) pole: Reform rhetoric privileges performance-based transfer to novel situations, though high-stakes standardized testing remains the dominant practice.
+    Soviet / post-Soviet pole: Mastery of systematic conceptual relations shown through logical sequence and precise definition (not rote); shifting toward competency-based assessment under reform.
+- D6 — Social purpose: The societal end that STEM education is understood to serve, shaping what counts as a valued outcome.  [R2: median_importance=3.0 IQR=1.0 endorsed=100%]
+    Comparative question: Is the primary end individual agency and democratic citizenship, or collective scientific-technological capacity?
+    Western (Anglo-American) pole: Individual agency and scientific literacy for democratic citizenship, alongside a strong human-capital/workforce-competitiveness strand.
+    Soviet / post-Soviet pole: Scientific-technological workforce formation for collective goals; shifting toward democratic citizenship and individual development under post-Soviet reform.
+- D7 — Curriculum governance and codification: The locus and material form of curricular authority - who fixes the curriculum, and in what artefacts - corresponding to Bernstein's framing (control over selection, sequencing, pacing and evaluation).  [R2: median_importance=4.0 IQR=1.0 endorsed=100%]
+    Comparative question: Is the curriculum fixed centrally in a single sanctioned textbook, or set as decentralised standards interpreted through market texts and teacher discretion?
+    Western (Anglo-American) pole: Decentralised/standards-based; market textbooks; substantial teacher and district discretion (weaker framing).
+    Soviet / post-Soviet pole: Centralised state programme plus a unified textbook (uchebnik) and prescriptive methodological guidance (stronger framing); partial decentralisation after 1991.
+
+DISSENT DIGEST:
+Anonymised digest of the main DISSENTING comments from Round 2 (importance was endorsed
+at ceiling for every dimension; the disagreement is almost entirely about DISTINCTIVENESS /
+non-redundancy). Reconsider especially the low-distinctiveness dimensions.
+
+- D1 (Epistemological basis) — distinctiveness Aiken's V = 0.58, the second lowest. Several
+  panelists hold that D1 overlaps D2/D3: realist ontology already "smuggles in" a structure to
+  mirror (D2) and an abstract-to-concrete route (D3). A recurring specific objection: the Western
+  pole's phrase "the learner's route to knowledge" is a pedagogical-logic (D3) claim, not an
+  ontological one, so D1 is not read as independent. A minority holds D1 is foundational and, once
+  restricted to pure ontology, genuinely dissociates (a realist can still favour concrete-to-abstract
+  inquiry).
+
+- D2 (Knowledge structure) — distinctiveness Aiken's V = 0.67. Widely seen as the crispest of the
+  cluster (nauchnost'/osnovy nauk vs big ideas), but panelists note it co-varies with D1's realism
+  and is tightly coupled to D3 in the Soviet tradition.
+
+- D3 (Pedagogical logic) — distinctiveness Aiken's V = 0.55, the lowest. The most-flagged
+  redundancy: several argue sequencing logic is a direct derivative of knowledge structure (D2), and
+  that the Soviet pole rests on the minority Davydov-Elkonin strand while conceding mainstream
+  metodyka was empirical-to-theoretical, so the contrast partly collapses.
+
+- D4 (Teacher's role) — distinctiveness Aiken's V = 0.67 but the widest disagreement (IQR = 2).
+  Objection: the definition's own admission that PCK and metodyka "partially converge" weakens the
+  contrast; D4 is seen by some as derivative of D2/D3 and as overlapping D7 (teacher discretion vs
+  structural authority). Supporters counter that professional-knowledge conception is a genuinely
+  separate axis.
+
+- D5 (Assessment philosophy) — distinctiveness Aiken's V = 0.82, mostly distinct. Main critique:
+  the Western pole conflates espoused reform philosophy (transfer) with enacted practice
+  (standardized testing); the dimension should pick one plane.
+
+- D6 (Social purpose) — distinctiveness Aiken's V = 0.91, clearly distinct. Minor caution that the
+  Western human-capital strand and Soviet workforce formation are functionally similar, so the
+  contrast is one of proportion, not kind.
+
+- D7 (Curriculum governance and codification) — distinctiveness Aiken's V = 0.97, the strongest and
+  most clearly non-redundant dimension; repeatedly called the most authentically Bernsteinian axis
+  (framing/control; uchebnik vs market textbooks). One caution that it borders D4 on "teacher
+  discretion" and one that governance is partly consequential to, rather than independent of, the
+  epistemic dimensions.
+
+
+Return ONLY this JSON object, same schema and scales as Round 2 (1-4 integers,
+every id present):
+```json
+{
+  "dimensions": [{"id": "D1", "importance": 0, "clarity": 0, "distinctiveness": 0, "comment": ""}],
+  "overall_comment": ""
+}
+```
+No text outside the JSON.
+

@@ -1,0 +1,76 @@
+{
+  "id": "glm-4.7",
+  "round": 1,
+  "channel": "ollama",
+  "model": "glm-4.7:cloud",
+  "family": "GLM",
+  "persona": "curriculum_theorist",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"Curriculum Governance and Control\",\n      \"definition\": \"The loci of authority over curriculum selection and the regulation of pedagogic time.\",\n      \"rationale\": \"The Soviet tradition is characterized by strong framing and centralized state control (instructional code), whereas the Anglo-American tradition exhibits weaker framing and significant school-level autonomy.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D1\", \"D2\"],\n      \"into\": \"Epistemology and Knowledge Structure\",\n      \"rationine\": \"D1 and D2 are effectively the same dimension: the 'nauchnost' of D2 is merely the curricular realization of the dialectical-materialist realism defined in D1.\"\n    },\n    {\n      \"ids\": [\"D3\", \"D4\"],\n      \"into\": \"Pedagogic Logic and Teacher Role\",\n      \"rationale\": \"Davydov's 'abstract-to-concrete' logic (D3) necessitates the teacher as an expert designer of activity (D4); they are two sides of the same instructional code.\"\n    }\n  ],\n  \"splits\": [\n    {\n      \"id\": \"D6\",\n      \"into\": [\n        \"Social Purpose: Ideological Goals\",\n        \"Social Purpose: Economic Stratification\"\n      ],\n      \"rationale\": \"The current dimension conflates the ideological aim (citizenship vs. collective power) with the stratification function (comprehensive vs. differentiated schooling), which is a key Bernsteinian distinction.\"\n    }\n  ],\n  \"rewrites\": [\n    {\n      \"id\": \"D1\",\n      \"suggested_definition\": \"The underlying rules of recognition for what counts as valid knowledge, ranging from horizontal (context-dependent) to vertical (theoretical) knowledge structures.\",\n      \"rationale\": \"The current definition confuses ontology with pedagogy; a Bernsteinian focus on knowledge structures avoids caricaturing the Western pole as merely 'constructivist'.\"\n    },\n    {\n      \"id\": \"D5\",\n      \"suggested_definition\": \"The basis of evaluation, contrasting competence-based (performance) models against acquisition-based (mastery of conceptual system) models.\",\n      \"rationale\": \"The current 'Western' pole ignores the prevalence of high-stakes standardized testing in the US/UK, which is not purely performance-based in the Bernsteinian sense.\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Internal Diversity of the 'Western' Tradition\",\n      \"why\": \"The 'Western' pole ignores the 'New Sociology of Education' and social realism, which argue for powerful knowledge in a way that parallels the Soviet emphasis on systematicity.\"\n    },\n    {\n      \"construct\": \"The Didactic Tradition\",\n      \"why\": \"Continental European (German/French) didactics, which influence both traditions, are absent, forcing a false binary between Anglo-American pragmatism and Soviet theory.\"\n    }\n  ],\n  \"overall_comment\": \"The framework relies on a reductive Cold War binary that ignores the shared verticality of academic knowledge in both traditions and the significant presence of constructivist pedagogies in post-Soviet reforms.\"\n}\n```",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Curriculum Governance and Control",
+        "definition": "The loci of authority over curriculum selection and the regulation of pedagogic time.",
+        "rationale": "The Soviet tradition is characterized by strong framing and centralized state control (instructional code), whereas the Anglo-American tradition exhibits weaker framing and significant school-level autonomy."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D1",
+          "D2"
+        ],
+        "into": "Epistemology and Knowledge Structure",
+        "rationine": "D1 and D2 are effectively the same dimension: the 'nauchnost' of D2 is merely the curricular realization of the dialectical-materialist realism defined in D1."
+      },
+      {
+        "ids": [
+          "D3",
+          "D4"
+        ],
+        "into": "Pedagogic Logic and Teacher Role",
+        "rationale": "Davydov's 'abstract-to-concrete' logic (D3) necessitates the teacher as an expert designer of activity (D4); they are two sides of the same instructional code."
+      }
+    ],
+    "splits": [
+      {
+        "id": "D6",
+        "into": [
+          "Social Purpose: Ideological Goals",
+          "Social Purpose: Economic Stratification"
+        ],
+        "rationale": "The current dimension conflates the ideological aim (citizenship vs. collective power) with the stratification function (comprehensive vs. differentiated schooling), which is a key Bernsteinian distinction."
+      }
+    ],
+    "rewrites": [
+      {
+        "id": "D1",
+        "suggested_definition": "The underlying rules of recognition for what counts as valid knowledge, ranging from horizontal (context-dependent) to vertical (theoretical) knowledge structures.",
+        "rationale": "The current definition confuses ontology with pedagogy; a Bernsteinian focus on knowledge structures avoids caricaturing the Western pole as merely 'constructivist'."
+      },
+      {
+        "id": "D5",
+        "suggested_definition": "The basis of evaluation, contrasting competence-based (performance) models against acquisition-based (mastery of conceptual system) models.",
+        "rationale": "The current 'Western' pole ignores the prevalence of high-stakes standardized testing in the US/UK, which is not purely performance-based in the Bernsteinian sense."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Internal Diversity of the 'Western' Tradition",
+        "why": "The 'Western' pole ignores the 'New Sociology of Education' and social realism, which argue for powerful knowledge in a way that parallels the Soviet emphasis on systematicity."
+      },
+      {
+        "construct": "The Didactic Tradition",
+        "why": "Continental European (German/French) didactics, which influence both traditions, are absent, forcing a false binary between Anglo-American pragmatism and Soviet theory."
+      }
+    ],
+    "overall_comment": "The framework relies on a reductive Cold War binary that ignores the shared verticality of academic knowledge in both traditions and the significant presence of constructivist pedagogies in post-Soviet reforms."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T13:56:40"
+}

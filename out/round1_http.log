@@ -1,0 +1,17 @@
+Round 1: 7 HTTP panelists, 4 Anthropic-agent panelists
+Anthropic task files (run via Agent tool, then ingest.py):
+   delphi/anthropic_tasks/claude-opus-4.8__r1.txt
+   delphi/anthropic_tasks/claude-sonnet-5__r1.txt
+   delphi/anthropic_tasks/claude-haiku-4.5__r1.txt
+   delphi/anthropic_tasks/claude-fable-5__r1.txt
+
+HTTP results:
+  gemma4-31b                 OK
+  glm-4.7                    OK
+  gpt-oss-120b               OK
+  minimax-m3                 OK
+  nemotron-3-super           OK
+  nemotron-3-ultra           OK
+  qwen3-coder-next           OK
+
+7/7 HTTP panelists returned valid JSON. Now run the 4 Anthropic tasks via Agent tool + ingest.py.

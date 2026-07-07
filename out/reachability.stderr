@@ -1,0 +1,16 @@
+reachable: 4/15
+  [OK  ] ollama    gemma4:31b-cloud           OK READY
+  [OK  ] ollama    minimax-m3:cloud           OK READY
+  [OK  ] ollama    nemotron-3-ultra:cloud     OK READY
+  [OK  ] ollama    qwen3-coder-next:cloud     OK READY
+  [FAIL] ollama    deepseek-v4-flash:cloud    HTTP Error 429: Too Many Requests
+  [FAIL] ollama    deepseek-v4-pro:cloud      HTTP Error 403: Forbidden
+  [FAIL] ollama    glm-4.7:cloud              HTTP Error 429: Too Many Requests
+  [FAIL] ollama    glm-5.1:cloud              HTTP Error 429: Too Many Requests
+  [FAIL] ollama    glm-5.2:cloud              HTTP Error 429: Too Many Requests
+  [FAIL] ollama    gpt-oss:120b-cloud         
+  [FAIL] ollama    kimi-k2.6:cloud            HTTP Error 429: Too Many Requests
+  [FAIL] ollama    kimi-k2.7-code:cloud       HTTP Error 429: Too Many Requests
+  [FAIL] ollama    minimax-m2.7:cloud         HTTP Error 403: Forbidden
+  [FAIL] ollama    nemotron-3-super:cloud     HTTP Error 429: Too Many Requests
+  [FAIL] ollama    qwen3.5:397b-cloud         HTTP Error 403: Forbidden

@@ -1,0 +1,8 @@
+family,n_ratings,mean_importance,mean_distinctiveness
+Claude,56,3.571,3.143
+GLM,14,3.571,3.286
+GPT-OSS,14,3.5,3.143
+Gemma,14,3.571,3.214
+MiniMax,14,3.5,3.0
+Nemotron,28,3.571,3.0
+Qwen,14,3.643,3.357

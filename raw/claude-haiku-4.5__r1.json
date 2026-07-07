@@ -1,0 +1,69 @@
+{
+  "id": "claude-haiku-4.5",
+  "round": 1,
+  "channel": "anthropic_agent",
+  "model": "haiku",
+  "family": "Claude",
+  "persona": "assessment_measurement_specialist",
+  "params": {
+    "temperature": 0.3,
+    "seed": 7
+  },
+  "raw_text": "```json\n{\n  \"additions\": [\n    {\n      \"name\": \"Student learning activity structure\",\n      \"definition\": \"The form and function of student cognitive engagement with content (instrumental performance of prescribed activities vs. student-initiated exploration; reproductive vs. productive activity).\",\n      \"rationale\": \"Davydov's uchebnaya deyatel'nost and inquiry-based learning involve fundamentally different structures of student work that are distinct from teacher role, knowledge organization, or epistemology.\"\n    },\n    {\n      \"name\": \"Empirical-to-theoretical emphasis\",\n      \"definition\": \"The balance between direct sensory/experimental engagement with phenomena and symbolic/theoretical representation as the primary medium of learning.\",\n      \"rationale\": \"Both traditions value phenomena and theory, but weight them differently; this is distinct from pedagogical direction (D3) and captures a meaningful axis of variation in curriculum design.\"\n    }\n  ],\n  \"merges\": [\n    {\n      \"ids\": [\"D1\", \"D2\", \"D3\"],\n      \"into\": \"Theoretical orientation to knowledge and learning\",\n      \"rationale\": \"These three dimensions are empirically and logically coupled: the realist epistemology (D1) strongly implies logical-derivation structure (D2) and abstract-to-concrete pedagogy (D3), creating apparent rather than genuine independence. They function as three expressions of a single foundational difference. Separating them risks treating as independent what are actually downstream entailments of a single orientation.\"\n    }\n  ],\n  \"splits\": [],\n  \"rewrites\": [\n    {\n      \"id\": \"D3\",\n      \"suggested_definition\": \"Direction and mode of abstraction: whether learning ascends from concrete instances to generalisation, or unfolds from theoretical analysis of the system of relationships to particular instantiations.\",\n      \"rationale\": \"The term 'abstract-to-concrete' misrepresents Davydov's theory, which emphasizes theoretical *analysis* of a deductive system, not pure abstraction divorced from concrete application. The rewrite clarifies what is actually being compared.\"\n    },\n    {\n      \"id\": \"D4\",\n      \"suggested_definition\": \"The professional knowledge base and decision-making authority of the teacher in relation to curriculum design and real-time instructional choices.\",\n      \"rationale\": \"Current definition conflates subject-matter expertise with authority over curriculum design; these can vary independently (a facilitator may still design rigorous curricula; an expert designer may delegate in-the-moment orchestration).\"\n    }\n  ],\n  \"missing\": [\n    {\n      \"construct\": \"Curriculum sequencing and scope\",\n      \"why\": \"The traditions differ substantially in how content is distributed across time (spiral vs. linear, concentrated vs. distributed) and in what constitutes a complete 'course', but this is not captured.\"\n    },\n    {\n      \"construct\": \"Internal diversity of the Western tradition\",\n      \"why\": \"The 'Western' pole flattens distinct approaches (Piagetian stage-based, Vygotskian social-constructivist, pragmatist inquiry, conceptual-change didactics); not all emphasize student-driven inquiry or downplay systematic conceptual structure.\"\n    },\n    {\n      \"construct\": \"Scope of reform in post-Soviet contexts\",\n      \"why\": \"D6 mentions reform but the framework does not specify which dimensions have been reformed in post-Soviet curricula and which remain continuous with Soviet tradition, obscuring whether 'Soviet/post-Soviet' is coherent as a category across all six dimensions.\"\n    }\n  ],\n  \"overall_comment\": \"The framework is ambitious and grounded in genuine curricular differences, but D1–D3 are logically and historically entangled rather than independent; merging them would strengthen non-redundancy without loss of content. The framework also under-represents the heterogeneity within both traditions—particularly Western curricula, which the Western pole caricatures as uniformly student-led and non-systematic.\"\n}\n```\n",
+  "parsed": {
+    "additions": [
+      {
+        "name": "Student learning activity structure",
+        "definition": "The form and function of student cognitive engagement with content (instrumental performance of prescribed activities vs. student-initiated exploration; reproductive vs. productive activity).",
+        "rationale": "Davydov's uchebnaya deyatel'nost and inquiry-based learning involve fundamentally different structures of student work that are distinct from teacher role, knowledge organization, or epistemology."
+      },
+      {
+        "name": "Empirical-to-theoretical emphasis",
+        "definition": "The balance between direct sensory/experimental engagement with phenomena and symbolic/theoretical representation as the primary medium of learning.",
+        "rationale": "Both traditions value phenomena and theory, but weight them differently; this is distinct from pedagogical direction (D3) and captures a meaningful axis of variation in curriculum design."
+      }
+    ],
+    "merges": [
+      {
+        "ids": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "into": "Theoretical orientation to knowledge and learning",
+        "rationale": "These three dimensions are empirically and logically coupled: the realist epistemology (D1) strongly implies logical-derivation structure (D2) and abstract-to-concrete pedagogy (D3), creating apparent rather than genuine independence. They function as three expressions of a single foundational difference. Separating them risks treating as independent what are actually downstream entailments of a single orientation."
+      }
+    ],
+    "splits": [],
+    "rewrites": [
+      {
+        "id": "D3",
+        "suggested_definition": "Direction and mode of abstraction: whether learning ascends from concrete instances to generalisation, or unfolds from theoretical analysis of the system of relationships to particular instantiations.",
+        "rationale": "The term 'abstract-to-concrete' misrepresents Davydov's theory, which emphasizes theoretical *analysis* of a deductive system, not pure abstraction divorced from concrete application. The rewrite clarifies what is actually being compared."
+      },
+      {
+        "id": "D4",
+        "suggested_definition": "The professional knowledge base and decision-making authority of the teacher in relation to curriculum design and real-time instructional choices.",
+        "rationale": "Current definition conflates subject-matter expertise with authority over curriculum design; these can vary independently (a facilitator may still design rigorous curricula; an expert designer may delegate in-the-moment orchestration)."
+      }
+    ],
+    "missing": [
+      {
+        "construct": "Curriculum sequencing and scope",
+        "why": "The traditions differ substantially in how content is distributed across time (spiral vs. linear, concentrated vs. distributed) and in what constitutes a complete 'course', but this is not captured."
+      },
+      {
+        "construct": "Internal diversity of the Western tradition",
+        "why": "The 'Western' pole flattens distinct approaches (Piagetian stage-based, Vygotskian social-constructivist, pragmatist inquiry, conceptual-change didactics); not all emphasize student-driven inquiry or downplay systematic conceptual structure."
+      },
+      {
+        "construct": "Scope of reform in post-Soviet contexts",
+        "why": "D6 mentions reform but the framework does not specify which dimensions have been reformed in post-Soviet curricula and which remain continuous with Soviet tradition, obscuring whether 'Soviet/post-Soviet' is coherent as a category across all six dimensions."
+      }
+    ],
+    "overall_comment": "The framework is ambitious and grounded in genuine curricular differences, but D1–D3 are logically and historically entangled rather than independent; merging them would strengthen non-redundancy without loss of content. The framework also under-represents the heterogeneity within both traditions—particularly Western curricula, which the Western pole caricatures as uniformly student-led and non-systematic."
+  },
+  "ok": true,
+  "error": null,
+  "ts": "2026-07-02T14:01:35"
+}
