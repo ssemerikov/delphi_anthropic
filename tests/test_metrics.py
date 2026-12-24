@@ -1,5 +1,5 @@
 import math
-from delphi.lib.metrics import (
+from lib.metrics import (
     i_cvi, s_cvi_ave, aiken_v, modified_kappa, pct_agreement, median, iqr,
 )
 

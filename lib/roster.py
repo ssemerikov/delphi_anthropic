@@ -6,7 +6,7 @@ ones actually generate text. Anthropic panelists (Agent-tool channel) are
 assumed reachable and are not probed here.
 
 Usage:
-    python3 delphi/lib/roster.py --probe > delphi/out/reachability.json
+    python3 lib/roster.py --probe > out/reachability.json
 """
 from __future__ import annotations
 import json, sys, time, concurrent.futures as cf, urllib.request

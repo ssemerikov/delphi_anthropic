@@ -6,8 +6,11 @@ saved to raw/<id>__r<n>.json. Anthropic-native panelists are NOT called here;
 instead their full prompt is written to anthropic_tasks/<id>__r<n>.txt to be
 executed via the Agent tool, then folded back with ingest.py.
 
-Usage:
-    python3 delphi/run_round.py --round 1 [--dry-run]
+The archived replies are the study's evidence, so a run that would replace them stops
+unless --overwrite is given. --dry-run writes nothing.
+
+Usage (from this folder, whatever it is called):
+    python3 run_round.py --round 1 [--dry-run] [--overwrite]
 """
 from __future__ import annotations
 import argparse
@@ -18,10 +21,9 @@ import sys
 import concurrent.futures as cf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-sys.path.insert(0, ROOT)
+sys.path.insert(0, HERE)
 
-from delphi.lib import llm_clients, parsing  # noqa: E402
+from lib import llm_clients, parsing  # noqa: E402
 
 RAW = os.path.join(HERE, "raw")
 TASKS = os.path.join(HERE, "anthropic_tasks")
@@ -76,8 +78,13 @@ def load_round2_aggregate():
     return agg
 
 
+def system_prompt(rnd):
+    """The system prompt was reworded between Rounds 2 and 3; use the one each round was run with."""
+    return _read(os.path.join(PROMPTS, "system.md" if rnd == 3 else "system_rounds1-2.md"))
+
+
 def build_messages(rnd, persona_text, inst):
-    system = _read(os.path.join(PROMPTS, "system.md")).replace("{{PERSONA}}", persona_text)
+    system = system_prompt(rnd).replace("{{PERSONA}}", persona_text)
     if rnd == 1:
         user = _read(os.path.join(PROMPTS, "round1.md")).replace(
             "{{INSTRUMENT}}", render_instrument(inst))
@@ -99,7 +106,8 @@ def save_raw(panelist, rnd, raw_text, error=None):
         "id": panelist["id"], "round": rnd, "channel": panelist["channel"],
         "model": panelist["model"], "family": panelist["family"], "persona": panelist["persona"],
         "params": {"temperature": panelist["temperature"], "seed": panelist["seed"]},
-        "raw_text": raw_text, "parsed": parsing.extract_json(raw_text or ""),
+        "raw_text": raw_text,
+        "parsed": parsing.extract_json(raw_text or "", parsing.EXPECTED_KEYS[rnd]),
         "ok": bool(raw_text) and error is None, "error": error,
         "ts": dt.datetime.now().isoformat(timespec="seconds"),
     }
@@ -108,9 +116,7 @@ def save_raw(panelist, rnd, raw_text, error=None):
     return obj
 
 
-def run_http(panelist, rnd, messages, dry):
-    if dry:
-        return (panelist["id"], "DRY")
+def run_http(panelist, rnd, messages):
     try:
         text = llm_clients.call(panelist["channel"], panelist["model"], messages,
                                 temperature=panelist["temperature"], seed=panelist["seed"])
@@ -122,22 +128,23 @@ def run_http(panelist, rnd, messages, dry):
         return (panelist["id"], f"FAIL: {str(e)[:60]}")
 
 
-def write_anthropic_task(panelist, rnd, messages):
-    body = (f"# Delphi panelist task — {panelist['id']} (round {rnd})\n"
+def task_body(panelist, rnd, messages):
+    return (f"# Delphi panelist task — {panelist['id']} (round {rnd})\n"
             f"# model={panelist['model']} persona={panelist['persona']}\n"
             f"# Run via the Agent tool with model override; the agent must reply with ONLY the JSON.\n\n"
             f"===== SYSTEM =====\n{messages[0]['content']}\n\n"
             f"===== USER =====\n{messages[1]['content']}\n")
-    path = os.path.join(TASKS, f"{panelist['id']}__r{rnd}.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(body)
-    return path
+
+
+def task_path(panelist, rnd):
+    return os.path.join(TASKS, f"{panelist['id']}__r{rnd}.txt")
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--round", type=int, required=True, choices=[1, 2, 3])
-    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--dry-run", action="store_true", help="show the plan; write nothing, call nothing")
+    ap.add_argument("--overwrite", action="store_true", help="replace the archived replies and prompts")
     args = ap.parse_args()
     rnd = args.round
 
@@ -148,27 +155,31 @@ def main():
     http = [p for p in panel if p["channel"] in ("ollama", "omniroute")]
     agent = [p for p in panel if p["channel"] == "anthropic_agent"]
 
-    # Anthropic-native: write prompt files for Agent-tool execution.
-    task_files = []
-    for p in agent:
-        msgs = build_messages(rnd, personas[p["persona"]], inst)
-        task_files.append(write_anthropic_task(p, rnd, msgs))
-
+    tasks = {task_path(p, rnd): task_body(p, rnd, build_messages(rnd, personas[p["persona"]], inst))
+             for p in agent}
     print(f"Round {rnd}: {len(http)} HTTP panelists, {len(agent)} Anthropic-agent panelists")
     print("Anthropic task files (run via Agent tool, then ingest.py):")
-    for t in task_files:
-        print("  ", os.path.relpath(t, ROOT))
+    for path in tasks:
+        print("  ", os.path.relpath(path, HERE))
 
     if args.dry_run:
-        print("\n[dry-run] not calling HTTP panelists. Sample plan:")
+        print("\n[dry-run] nothing written, no panelist called. Sample plan:")
         for p in http:
             print(f"  would call {p['channel']:9} {p['model']:24} as {p['persona']}")
         return
 
+    archived = [f for f in [os.path.join(RAW, f"{p['id']}__r{rnd}.json") for p in http] + list(tasks)
+                if os.path.exists(f)]
+    if archived and not args.overwrite:
+        sys.exit(f"{len(archived)} archived Round {rnd} files would be replaced. "
+                 "Work in a copy, or pass --overwrite.")
+    for path, body in tasks.items():
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(body)
+
     results = []
     with cf.ThreadPoolExecutor(max_workers=2) as ex:
-        futs = {ex.submit(run_http, p, rnd, build_messages(rnd, personas[p["persona"]], inst),
-                          False): p for p in http}
+        futs = {ex.submit(run_http, p, rnd, build_messages(rnd, personas[p["persona"]], inst)): p for p in http}
         for fut in cf.as_completed(futs):
             results.append(fut.result())
 

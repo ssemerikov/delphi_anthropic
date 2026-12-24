@@ -8,7 +8,7 @@ and an optional family breakdown. Emits CSVs + pgfplots .dat files and prints
 a consensus summary.
 
 Usage:
-    python3 delphi/analyze.py [--round N] [--family-breakdown]
+    python3 analyze.py [--round N] [--family-breakdown]
 """
 from __future__ import annotations
 import argparse
@@ -20,9 +20,8 @@ import sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
-sys.path.insert(0, ROOT)
-from delphi.lib import metrics  # noqa: E402
+sys.path.insert(0, HERE)
+from lib import metrics  # noqa: E402
 
 RAW = os.path.join(HERE, "raw")
 OUT = os.path.join(HERE, "out")

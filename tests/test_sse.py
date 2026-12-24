@@ -1,4 +1,4 @@
-from delphi.lib.llm_clients import parse_sse_content
+from lib.llm_clients import parse_sse_content
 
 
 def test_parse_sse_accumulates_delta_content():

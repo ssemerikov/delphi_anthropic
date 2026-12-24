@@ -1,5 +1,5 @@
 import pytest
-from delphi.lib.parsing import extract_json, validate_ratings
+from lib.parsing import extract_json, repair_truncated, validate_ratings
 
 
 def test_extract_fenced_json():
@@ -40,3 +40,30 @@ def test_validate_ratings_bad_range():
     obj = {"criteria": [{"id": "C1", "relevance": 5, "clarity": 3, "feasibility": 3}]}
     with pytest.raises(ValueError):
         validate_ratings(obj, ["C1"])
+
+
+TRUNCATED = ('```json\n{"additions": [{"name": "Governance", "definition": "who decides"}], '
+             '"merges": [{"ids": ["D2", "D3"]}], "missing": [{"construct": "A", "why": "B"}, {"construct": "cut o')
+
+
+def test_fragment_of_truncated_reply_is_rejected_when_keys_are_required():
+    # Without `required` the first balanced inner object is returned (the bug behind the
+    # archived `parsed` field of raw/minimax-m3__r1.json); with it, nothing is.
+    assert extract_json(TRUNCATED) == {"name": "Governance", "definition": "who decides"}
+    assert extract_json(TRUNCATED, required=("additions",)) is None
+
+
+def test_required_keys_accept_a_complete_reply():
+    assert extract_json('{"dimensions": []}', required=("dimensions",)) == {"dimensions": []}
+
+
+def test_repair_truncated_keeps_only_complete_elements():
+    assert repair_truncated(TRUNCATED) == {
+        "additions": [{"name": "Governance", "definition": "who decides"}],
+        "merges": [{"ids": ["D2", "D3"]}],
+        "missing": [{"construct": "A", "why": "B"}],
+    }
+
+
+def test_repair_truncated_returns_none_without_json():
+    assert repair_truncated("no json here") is None
